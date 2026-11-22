@@ -19,7 +19,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Fluffernuttersandwich/Borscht/refs/heads/main/assets/Borscht_Gallery_1600x900.jpg",
       "readme": "https://github.com/Fluffernuttersandwich/Borscht",
-      "download": "https://authored-files.wabbajack.org/Borscht.wabbajack_04da9981-ae52-4123-9fa1-66139f0eb81a",
+      "download": "https://authored-files.wabbajack.org/Borscht.wabbajack_3c0bb75b-7a36-4ca3-a203-66b911270ce7",
       "machineURL": "Borscht",
       "discordURL": "https://discord.gg/Ay2pVZHE7S",
       "websiteURL": "",
@@ -31,17 +31,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "e7zLpKdGPb8=",
-      "Size": 7058417,
-      "NumberOfArchives": 223,
-      "SizeOfArchives": 16460075678,
-      "NumberOfInstalledFiles": 5227,
-      "SizeOfInstalledFiles": 18870532243,
-      "TotalSize": 35330607921
+      "Hash": "+3ELlJRxww0=",
+      "Size": 102255522,
+      "NumberOfArchives": 232,
+      "SizeOfArchives": 17103377193,
+      "NumberOfInstalledFiles": 5369,
+      "SizeOfInstalledFiles": 19776666473,
+      "TotalSize": 36880043666
     },
-    "version": "2.1.0.3",
+    "version": "2.1.0.4",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-10-28T01:36:03.6314709Z",
+    "dateUpdated": "2026-11-22T01:34:03.0724158Z",
     "repositoryName": ""
   }
 ]
