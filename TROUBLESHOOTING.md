@@ -1,14 +1,14 @@
-# 🍲 Borscht Troubleshooting
+# 🍲 WISH GRANTER Troubleshooting
 
-This guide covers basic troubleshooting and support for **Borscht**, a
+This guide covers basic troubleshooting and support for **Wish Granter (WG)**, a
 Wabbajack Mod List for **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
 
 ## 💬 Getting Support
 
-Borscht support is provided through the **Smörgåsbord Discord Server**
-under the **Borscht** category and its related support channels.
+WG support is provided through the **CLIKRAD GROUP Discord Server**
+under the **Stalker2 (S2)** category and its related support channels.
 
-**Discord:** https://discord.gg/Ay2pVZHE7S
+**Discord:** [https://discord.gg/ThxBBCzMNG] 
 
 Before requesting help, please work through the basic troubleshooting
 steps below and collect the appropriate logs. Providing useful
@@ -22,33 +22,36 @@ Please check the following first:
 
 -   🎮 Make sure **S.T.A.L.K.E.R. 2** is fully updated through Steam.
 -   🍲 Make sure you are using the current version/revision of
-    **Borscht**.
+    **WG**.
 -   🚀 Launch the game through **Mod Organizer 2 (MO2)** using the
-    Borscht installation.
+    WG installation.
 -   🔄 Restart MO2 and the game and try again.
 -   📝 If the problem is repeatable, note exactly what you were doing
     when it occurred.
 -   🧩 If you added, removed, updated, or changed any mods, mention this
     when requesting support.
 
-### 🛠️ Modified Borscht Installations
+### 🛠️ Rule 11
 
-Borscht is designed to be customized, but troubleshooting a modified
-installation is naturally more difficult.
+Rule 11 is a widely used community rule in automated modding tools like Wabbajack/MO2 that states: **if you modify a pre-built mod list in any way, you void official support from the list's authors.**
 
-If you have:
+**Why It Exists**
 
--   ➕ Added mods
--   ➖ Removed mods
--   ⬆️ Updated individual mods yourself
--   🔀 Changed the load order
--   ⚙️ Changed mod configuration files
--   📁 Manually installed files into the STALKER 2 game directory
+Mod list authors spend hundreds of hours patching, resolving conflicts, and testing a specific combination of mods to ensure stability. Because they cannot troubleshoot unknown variables, they refuse help if the list is altered.
 
-...please tell us when requesting support.
+**What Counts as "Rule 11"**
 
-When possible, determine whether the problem also occurs with the
-**default Borscht configuration**.
+You trigger Rule 11—and are on your own for troubleshooting—if you do any of the following after installing a list:
+• Adding new mods (even seemingly harmless texture or UI tweaks).
+• Removing or disabling included mods.
+• Updating individual mods inside the list manually instead of waiting for an official list update.
+• Changing the load order or altering custom patches.
+
+**Common Community Usage**
+
+• "Rule 11-ing a list": Modders frequently use it as a verb (e.g., "I'm going to Rule 11 this list"), meaning they plan to use a curated mod list as a stable baseline and then customize it at their own risk.
+• Rule 11 Separators: Many mod list creators actually include a dedicated [Rule 11] separator or section at the bottom of Mod Organizer 2. This gives experienced users a designated spot to place their own added mods, along with tips like adding [No Delete] to mod names so Wabbajack doesn't wipe them during future updates.
+• Safe Exceptions: Most lists allow you to tweak settings inside the in-game Mod Configuration Menu (MCM) without voiding support, unless a specific setting is explicitly marked as "do not touch" in the list's README.
 
 ------------------------------------------------------------------------
 
@@ -121,12 +124,12 @@ complete crash folder provides more diagnostic information.
 
 ## 🚫 Game Crashes on Startup
 
-If Borscht crashes before reaching the main menu:
+If WG crashes before reaching the main menu:
 
 1.  🔄 Restart your computer.
-2.  🍲 Start Borscht's Mod Organizer 2.
-3.  👤 Make sure you are using the intended Borscht profile.
-4.  🚀 Launch STALKER 2 through MO2.
+2.  🍲 Start WG's Mod Organizer 2.
+3.  👤 Make sure you are using the intended WG profile.
+4.  🚀 Run STALKER 2 through MO2.
 5.  💥 Reproduce the crash once.
 6.  📁 Collect the newest crash report from:
 
@@ -137,8 +140,8 @@ If Borscht crashes before reaching the main menu:
 7.  📦 ZIP the newest crash folder and provide it when requesting
     support.
 
-If you have changed the Borscht mod configuration, also test with the
-**default Borscht configuration** if possible.
+If you have changed the WG mod configuration, also test with the
+**default WG Profile configurations** if possible.
 
 ------------------------------------------------------------------------
 
@@ -169,7 +172,7 @@ Please provide the newest crash folder from:
 
 ------------------------------------------------------------------------
 
-## 🧪 Test Whether the Problem Happens Without Borscht
+## 🧪 Test Whether the Problem Happens Without WG
 
 One of the most useful troubleshooting questions is:
 
@@ -177,12 +180,12 @@ One of the most useful troubleshooting questions is:
 
 If the problem also occurs completely unmodded, it may be a STALKER 2,
 driver, hardware, Steam, or game-installation problem rather than a
-Borscht problem.
+WG problem.
 
-If the problem occurs **only with Borscht**, we can begin investigating
+If the problem occurs **only with WG**, we can begin investigating
 the mod list.
 
-⚠️ **Do not delete your Borscht installation just to perform this
+⚠️ **Do not delete your WG installation just to perform this
 test.**
 
 ------------------------------------------------------------------------
@@ -191,10 +194,10 @@ test.**
 
 If something appears visually broken:
 
--   📸 Take a screenshot.
+-   📸 Take a screenshot or short video (if necessary).
 -   📍 Note where the problem occurs.
 -   🔁 Note whether it happens consistently.
--   🍲 Test whether the problem occurs using the default Borscht
+-   🍲 Test whether the problem occurs using the default WG
     configuration.
 -   🧪 If practical, check whether the same problem occurs in unmodded
     STALKER 2.
@@ -205,7 +208,7 @@ Please include the screenshot and your latest:
 Stalker2.log
 ```
 
-A visual problem that continues to occur without Borscht may indicate a
+A visual problem that continues to occur without WG may indicate a
 problem with the base game rather than the mod list.
 
 ------------------------------------------------------------------------
@@ -214,13 +217,13 @@ problem with the base game rather than the mod list.
 
 Check the following:
 
--   🚀 Are you launching STALKER 2 through Borscht's MO2?
+-   🚀 Are you launching STALKER 2 through WG's MO2?
 -   ☑️ Is the mod enabled in MO2?
 -   🔗 Are its required mods also enabled?
 -   🔀 Did you change the load order?
 -   ⬆️ Did you manually update the mod?
 -   📁 Did you install another version of the same mod manually?
--   🍲 Does the problem occur with the default Borscht configuration?
+-   🍲 Does the problem occur with the default WG configuration?
 
 If you customized your mod selection, include those changes when
 requesting support.
@@ -241,9 +244,9 @@ performance problem, please include:
 -   🎞️ Frame Generation enabled or disabled
 -   📊 Approximate FPS
 -   📍 Location where the problem occurs
--   🧪 Whether the same performance problem occurs without Borscht
+-   🧪 Whether the same performance problem occurs without WG
 
-If possible, compare vanilla STALKER 2 and Borscht in approximately the
+If possible, compare vanilla STALKER 2 and WG in approximately the
 **same location and conditions**.
 
 ------------------------------------------------------------------------
@@ -256,7 +259,7 @@ missing base-game files.
 ⚠️ However, do **not** use Steam verification as a universal first
 troubleshooting step unless instructed to do so.
 
-Borscht or other modding tools may intentionally interact with files
+WG or other modding tools may intentionally interact with files
 associated with the game installation. Verification can therefore
 complicate troubleshooting in some situations.
 
@@ -271,13 +274,13 @@ Please avoid drastic troubleshooting steps before asking for help.
 
 Do **not**:
 
--   🗑️ Delete your entire Borscht installation before collecting logs.
+-   🗑️ Delete your entire WG installation before collecting logs.
 -   🗑️ Randomly delete files from the STALKER 2 directory.
--   ⬆️ Manually update individual Borscht mods unless you understand the
+-   ⬆️ Manually update individual WG mods unless you understand the
     consequences.
--   📦 Install another copy of a Borscht mod manually over the existing
+-   📦 Install another copy of a WG mod manually over the existing
     version.
--   🔀 Use Vortex to manage the same Borscht installation.
+-   🔀 Use Vortex to manage the same WG installation.
 -   🌐 Download random DLL files or "fixes" from videos or unknown
     websites.
 -   🧹 Use registry cleaners or similar "PC repair" utilities.
@@ -290,14 +293,14 @@ before deleting it.**
 
 ## 🆘 What to Include When Requesting Support
 
-When posting in the **Borscht support channels** on the Smörgåsbord
+When posting in the **WG support channels** on the Smörgåsbord
 Discord, please include:
 
--   🍲 **Borscht version/revision**
+-   🍲 **WG version/revision**
 -   📝 **Description of the problem**
 -   🎮 **What you were doing when it happened**
 -   🔁 **Whether the problem is repeatable**
--   ⚙️ **Whether you are using the default Borscht configuration**
+-   ⚙️ **Whether you are using the default WG configuration**
 -   🧩 **Any mods you added, removed, updated, or changed**
 -   📄 **`Stalker2.log` for normal problems**
 -   📦 **Newest zipped crash folder for crashes**
@@ -330,7 +333,7 @@ If you are having a problem downloading the list through Wabbajack, it could be 
 
 Wabbajack can have silent failures when you try to download a Mod List if you have your Windows Region set to something other than English.
 
-It only works in English.
+It generally only works in English.
 
 Exit the Wabbajack application. Go to the Windows Control Panel > Region > use the dropdown and select English.
 
@@ -358,20 +361,17 @@ Create Antivirus exceptions for:
 
 ### NexusMods Login
 
-You **must** be logged into Nexus Mods **inside the Wabbajack application**.
+You **must** be logged into NexusMods **inside the Wabbajack application**.
 
 Being logged in via browser alone is not enough.
 
 ---
 
-## 💬 Borscht Support
+## 💬 WG Support
 
-Support is provided through the **Smörgåsbord Discord Server**.
+Where to receive Support: https://discord.gg/ThxBBCzMNG
 
-Join the server and look for the **Borscht** category and its related
-channels:
-
-**https://discord.gg/Ay2pVZHE7S**
+Please join the **CLIKRAD GROUP Discord Server** and post within the Stalker2 section under the correct channels.
 
 📜 Please provide logs whenever possible. A useful log is usually much
 more helpful than a screenshot of an error message.
