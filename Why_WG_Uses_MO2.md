@@ -1,8 +1,8 @@
-# 🥫 Why Borscht Uses Mod Organizer 2
+# Why Wish Granter (WG) Uses Mod Organizer 2
 
-Borscht is built around **Mod Organizer 2 (MO2)** because it provides the cleanest, most reliable way to manage a large mod setup. ☢️
+WG is built around **Mod Organizer 2 (MO2)** because it provides the cleanest, most reliable way to manage a large mod setup. ☢️
 
-STALKER 2 modding is still evolving. As mod lists grow, managing dozens or hundreds of mods manually becomes increasingly difficult. Borscht uses **MO2 + Wabbajack** to provide a consistent, reproducible installation that is easier to maintain, troubleshoot, and support. 🛠️
+STALKER 2 modding is still evolving. As mod lists grow, managing dozens or hundreds of mods manually becomes increasingly difficult. WG uses **MO2 + Wabbajack** to provide a consistent, reproducible installation that is easier to maintain, troubleshoot, and support. 🛠️
 
 ---
 
@@ -38,7 +38,7 @@ Workshop also does not provide the same level of:
 ✅ Advanced troubleshooting tools  
 ✅ Profile management  
 
-Borscht is designed around having complete control over the entire mod setup. 🎯
+WG is designed around having complete control over the entire mod setup. 🎯
 
 ---
 
@@ -47,7 +47,7 @@ Borscht is designed around having complete control over the entire mod setup. �
 Vortex is a capable mod manager for individuals that already know how to troubleshoot its many quirks. 
 But in supporting hundreds to thousands of users through multiple revisions, it becomes a mess.
 
-Borscht is built specifically around MO2 because of how it handles **large, complex mod lists**.
+WG is built specifically around MO2 because of how it handles **large, complex mod lists**.
 
 The biggest difference is MO2's **Virtual File System (VFS)**.
 
@@ -58,7 +58,7 @@ This means:
 ✅ Your original game files stay clean  
 ✅ Mods remain separated from each other  
 ✅ Removing a mod does not leave behind hidden leftovers  
-✅ Multiple profiles can share the same installation  
+✅ Multiple profiles can share the same installation
 ✅ Troubleshooting is easier because changes are controlled and visible  
 
 One of MO2's greatest advantages is knowing exactly what is active and where it comes from. 🔎
@@ -69,9 +69,9 @@ One of MO2's greatest advantages is knowing exactly what is active and where it 
 
 ---
 
-# 🛠️ Why MO2 is the Right Choice for Borscht
+# 🛠️ Why MO2 is the Right Choice for WG
 
-Borscht is not just a collection of mods.
+WG is not just a collection of mods.
 
 It is a maintained modding experience. ☢️
 
@@ -83,7 +83,7 @@ MO2 provides tools that make this possible:
 
 Switch between different setups without reinstalling everything.
 
-Future Borscht profiles can provide different experiences while sharing the same foundation.
+WG Profiles can provide different experiences while sharing the same foundation... like having four mod lists in one!
 
 ---
 
@@ -103,9 +103,9 @@ This turns the mod list into a guided experience instead of a folder full of fil
 
 ## 🔍 Compatibility Checking
 
-Borscht includes additional tools designed to improve user experience.
+WG includes additional tools designed to improve user experience.
 
-The **Borscht Compatibility Checker** can warn users about:
+The **WG Compatibility Checker** can warn users about:
 
 - Known mod conflicts
 - Required dependencies
@@ -117,7 +117,7 @@ The goal is to catch problems before they become troubleshooting sessions. ✅
 
 ## 📦 Wabbajack Integration
 
-Wabbajack allows Borscht to be installed consistently:
+Wabbajack allows WG to be installed consistently:
 
 ✅ Same mods  
 ✅ Same versions  
@@ -128,9 +128,9 @@ Whether you are a first-time mod user or an experienced veteran, everyone starts
 
 ---
 
-# 🥣 The Borscht Philosophy
+# 🥣 The WG Philosophy
 
-Borscht is not about making you spend hours managing mods.
+WG is not about making you spend hours managing mods.
 
 It is about getting you into the Zone faster.
 
@@ -150,7 +150,7 @@ More time:
 
 ---
 
-# 🎯 Borscht's Goal
+# 🎯 WG's Goal
 
 
 **Spend less time fighting your mod installation and more time exploring the Zone. ☢️**
