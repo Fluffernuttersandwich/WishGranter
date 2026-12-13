@@ -50,7 +50,9 @@ You trigger Rule 11—and are on your own for troubleshooting—if you do any of
 **Common Community Usage**
 
 • "Rule 11-ing a list": Modders frequently use it as a verb (e.g., "I'm going to Rule 11 this list"), meaning they plan to use a curated mod list as a stable baseline and then customize it at their own risk.
+
 • Rule 11 Separators: Many mod list creators actually include a dedicated [Rule 11] separator or section at the bottom of Mod Organizer 2. This gives experienced users a designated spot to place their own added mods, along with tips like adding [No Delete] to mod names so Wabbajack doesn't wipe them during future updates.
+
 • Safe Exceptions: Most lists allow you to tweak settings inside the in-game Mod Configuration Menu (MCM) without voiding support, unless a specific setting is explicitly marked as "do not touch" in the list's README.
 
 ------------------------------------------------------------------------
