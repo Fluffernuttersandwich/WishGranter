@@ -17,25 +17,19 @@ keeping the experience recognizable as S.T.A.L.K.E.R. 2.
 ## ⚙️ System Requirements
 
 - Windows 10 / 11
-_I do not currently support Linux installations, but if you want to try and make a guide, I will post it._
+_I do not currently support Linux installations, but if you want to try it, then make a guide, I will post it._
 
 
 If you can comfortably run vanilla **S.T.A.L.K.E.R. 2**, you should have
 a reasonable starting point for WG.
 
+
+<img width="2748" height="1426" alt="image" src="https://github.com/user-attachments/assets/80ebe4eb-20aa-4722-8a27-e96aebd137b3" />
+
+
 Some of the optional mods (like the ReShades) and A-Life mods may be more demanding than the vanilla game.
 
-
-### Recommended
-
--   SSD strongly recommended
--   16 GB of system memory (RAM) minimum; more is recommended for S.T.A.L.K.E.R. 2
--   GPU with 8GB+ of VRAM
--   Enough free disk space for S.T.A.L.K.E.R. 2, WG, and Wabbajack
-    download archives
-
-
-WG is an 10GB download, and unzipped is another 10GB, so about 20GB total storage required for the pack. 
+WG is an 10GB download, and unzipped is another 10GB, so about **20GB total storage required for the pack**. 
 
 
 ## 🛠️ Required Software
