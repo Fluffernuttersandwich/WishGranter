@@ -1,8 +1,5 @@
 # WISH GRANTER
 
-> **A modular Vanilla+ Wabbajack mod list for S.T.A.L.K.E.R. 2: Heart of Chornobyl**
-
-
 <img width="2288" height="1287" alt="Banner1" src="https://github.com/user-attachments/assets/6e418e46-e349-488e-ad1e-eb5d4e68aa0d" />
 
 ## Useful Links for WISH GRANTER:
@@ -22,11 +19,11 @@
 
 What makes this Mod List different from others, is that it contains multiple Mod Lists in one through the ModOrganizer2 Profile system:
 
-- **CLIKRAD's Roadside Cinema**: Focusing on Atmosphere, Immersion, Hardcore Challenge, and Visual Distinction.
-- **Fin's Wish**: A deluxe, feature-rich, moderately challenging, but fun way to play.
-- **Borscht**: A Vanilla+, more relaxed experience to enjoy the story.
+- **CLIKRAD's Roadside Cinema**: This Profile focuses on Atmosphere, Immersion, Visual Distinction, and a Hardcore Difficulty.
+- **Fin's Wish**: This Profile is a deluxe, feature-rich, moderately challenging, but fun way to play.
+- **Borscht**: The Vanilla+ Profile is for a more relaxed experience to enjoy the story.
 
-The list brings together gameplay improvements, visual enhancements, quality-of-life changes, equipment, immersion mods, fixes, rebalances, and larger overhauls into a single organized installation.
+The list brings together gameplay improvements, visual enhancements, quality-of-life changes, new equipment, immersion mods, fixes, rebalances, and larger overhauls into a single organized installation.
 
 Rather than manually downloading, extracting, restructuring, installing, and maintaining a large collection of S.T.A.L.K.E.R. 2 mods yourself, Wabbajack and Mod Organizer 2 handle much of the tedious work for you.
 
