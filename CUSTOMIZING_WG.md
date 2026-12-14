@@ -8,7 +8,13 @@ WISH GRANTER (WG) is designed to be highly modular. Mod Organizer 2 (MO2) makes 
 - Share your exact toggled setup with another WG user
 - Add your own compatible S.T.A.L.K.E.R. 2 mods without touching the vanilla game directory
 
-This guide covers all of that in one place.
+
+### However, Rule 11 applies!
+
+## 🛠️ Rule 11
+
+**Rule 11** is a widely used community rule in automated modding tools like Wabbajack/MO2 that states: 
+if you modify a pre-built mod list in any way, you void official support from the list's authors.
 
 ---
 
@@ -33,20 +39,22 @@ This only takes about a minute and can save you from having to redo your mod tog
 
 MO2 stores your enabled and disabled mod selections inside your Profile.
 
-WG's official Profile is intended to remain the known-good configuration used for testing and troubleshooting.
+WG's official Profiles are intended to remain the known-good configuration used for testing, troubleshooting, or playing them as-is.
 
 Your personal configuration should live in a separate Profile.
 
-For example:
+For example, you want to play Clikrad's Roadside Cinema, but you want to toggle a few dozen mods.
 
+You would copy Clikrad's Roadside Cinema, rename it, and put [NoDelete] in front of the name of your newly copied profile.
+
+**EXAMPLE:**
 ```text
-Clikrad's Roadside Cinema
 [NoDelete]CoolGuy87's version of Roadside Cinema
 ```
 
 The original **Roadside Cinema** Profile remains available as your clean reference.
 
-Your `[NoDelete]` Profile becomes your personal configuration.
+Your `[NoDelete]CoolGuy87's version of Roadside Cinema` Profile becomes your personal configuration.
 
 
 You must also put `[NoDelete]` in front of every mod you add from outside of the list. 
