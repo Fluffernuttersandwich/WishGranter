@@ -61,6 +61,10 @@ You must also put `[NoDelete]` in front of every mod you add from outside of the
 
 This is the only way off-list mods you add will remain after you update the list through Wabbajack!
 
+### What is the purpose of the [NoDelete] prefix?
+
+The [NoDelete] prefix is designed to save your Profiles and added-from-off-list mods from being deleted when you update the mod list.
+
 ---
 
 ## Step 1 – Open the Profile Menu in MO2
@@ -635,9 +639,9 @@ Your Mod\
 The safest way to customize WG is:
 
 1. Keep the official **WG** Profiles untouched.
-2. Create **[NoDelete]CoolGuy87's version of Roadside Cinema**.
-3. Add personal mods only through MO2.
+2. Create your own Profile copies like: **[NoDelete]CoolGuy87's version of Roadside Cinema**.
+3. Add personal mods only through MO2, in your personal copied Profile.
 4. Keep the vanilla game directory clean.
 5. Change only a few things at a time.
-6. Test your changes.
+6. Test your changes in a new save prior to testing them in a mid-game-save.
 7. If something breaks, switch back to the official **WG** Profile and compare.
