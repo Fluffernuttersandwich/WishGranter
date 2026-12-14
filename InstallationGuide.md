@@ -471,7 +471,7 @@ This simply tells NexusMods that you want this instance of MO2 to be able to dow
 
 In MO2:
 
-1.  Confirm the **WG** profile is selected.
+1.  Select the Profile of your choice from the Profile dropdown in MO2.
 2.  Confirm **S.T.A.L.K.E.R. 2: Heart of Chornobyl** is selected in the
     executable dropdown.
 3.  Click **Run**.
@@ -481,7 +481,7 @@ In MO2:
 > ALWAYS launch WG through Mod Organizer 2.
 >
 > Steam may be running in the background,
-> but **MO2 should initiate the WG game launch**.
+> but **MO2 should initiate the WG modded game launch**.
 >
 > Do _not_ launch the game from a normal Steam shortcut, desktop
 > S.T.A.L.K.E.R. 2 shortcut, or the game's executable when you intend to
@@ -558,124 +558,6 @@ Cursor-hover over MO2 Notes when additional information is available.
 
 ------------------------------------------------------------------------
 
-# 🧪 Customizing WG
-
-You are welcome to customize the list.
-
-However, some mods:
-
--   Require other mods
--   Conflict with alternatives
--   Replace the same S.T.A.L.K.E.R. 2 assets
--   Are intended as mutually exclusive variants for specific Profiles
--   May not be safe to add/remove from an existing save
--   Require a New Save
-
-### Best Practices
-
--   Never enable/disable/delete mods while the game is running
--   Only make major mod changes before starting a serious
-    playthrough
--   Use a test save when experimenting
--   Keep the official **WG** Profiles intact
--   Use **[NoDelete]WG - Personal** or another copied profile for
-    customization
-
-------------------------------------------------------------------------
-
-# ➕ Adding Your Own Mods
-
-Advanced users may add additional mods through MO2.
-
-> [!WARNING]
-> Support is provided against the _official_ WG Profile configurations only!
->
-> You are welcome to customize WG, but if you encounter a problem
-> you may be asked to reproduce it using the unmodified/default WG
-> profiles before troubleshooting can continue.
-
-Do **not** manually install your additional mods into the vanilla game's
-`~mods` folder.
-
-Keep them inside WG/MO2 so that their presence is visible and
-manageable.
-
-### ⚠️ Do Not Blindly Update Individual Mods
-
-MO2 or Nexus may report that a newer version of an included mod exists.
-
-That does **not** automatically mean you should update it.
-
-A newer release may:
-
--   Mess up existing and functional folder structure
--   Require a newer game version
--   Add or remove dependencies
--   Conflict with another WG mod
--   Require changes elsewhere in the list
-
-Unless you know what you are doing, use the version supplied by the
-current WG release and allow the **WG list updates** to handle
-tested mod updates.
-
-------------------------------------------------------------------------
-
-# 🔄 Updating WG
-
-Before updating:
-
-1.  Read the WG changelog in the Discord's #WG-updates channel or NexusMods Collection page.
-2.  Pay attention to warnings about save compatibility. Updating the list may require a New Save!
-3.  Close MO2 and S.T.A.L.K.E.R. 2.
-4.  Open Wabbajack.
-5.  Install the new WG release using the **same WG
-    installation location**.
-6.  Allow Wabbajack to update the list.
-
-Wabbajack can reuse archives already present in the download folder, so
-an update generally does not require downloading the entire list again.
-
-> [!CAUTION]
->
-> Wabbajack updates can remove or replace files that are
-> not part of the official list.
->
-> Keep personal modifications organized and preserve anything important
-> before updating.
->
-> Use [NoDelete] in front of the names of Profiles and any off-list mods you added.
-
-------------------------------------------------------------------------
-
-# 🧯 Troubleshooting
-
-See:
-
-➡️ **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)**
-
-When asking for help, first test against the official/default WG
-profile whenever possible.
-
-## Before Asking for Support
-
-Confirm all of the following:
-
--   [ ] I am using a supported version of S.T.A.L.K.E.R. 2.
--   [ ] I unsubscribed from S.T.A.L.K.E.R. 2 Steam Workshop mods.
--   [ ] Vortex is not deploying S.T.A.L.K.E.R. 2 mods.
--   [ ] The vanilla game's `Stalker2\Content\Paks\~mods\` folder
-    contains no manually installed mods.
--   [ ] You are not using an Engine.ini file from AppData
--   [ ] I verified the game through Steam.
--   [ ] Vanilla S.T.A.L.K.E.R. 2 launches successfully.
--   [ ] WG is installed outside Windows-protected folders.
--   [ ] WG is **not** installed inside the S.T.A.L.K.E.R. 2 game
-    directory.
--   [ ] I launch WG through its _included_ Mod Organizer 2.
--   [ ] I tested the issue using the official/default WG profile.
-
-------------------------------------------------------------------------
-
 # 🗑️ Uninstalling WG
 
 Because WG is managed separately from the vanilla game, removing
@@ -704,7 +586,7 @@ WG is built around a simple idea:
 For the smoothest experience:
 
 -   Keep Steam Workshop mods unsubscribed
--   Keep Vortex away from the WG setup
+-   Don't use mods for Stalker2 with Vortex.
 -   Keep manually installed mods out of the vanilla `~mods` folder
 -   Never use an Engine.ini!
 -   Launch through WG's MO2
@@ -715,4 +597,4 @@ For the smoothest experience:
 
 Welcome to the Zone.
 
-🥣 **Enjoy your experience with WISH GRANTER.**
+**Enjoy your experience with WISH GRANTER.**
