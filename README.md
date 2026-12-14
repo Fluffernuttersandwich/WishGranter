@@ -80,29 +80,9 @@ Many included mods can be individually enabled or disabled through Mod Organizer
 
 ---
 
-## Compatibility
-
-- **Game:** S.T.A.L.K.E.R. 2: Heart of Chornobyl
-- **Platform:** PC, specifically Windows 10/11, from Steam
-- **Distribution:** Wabbajack
-- **Mod Manager:** Mod Organizer 2
-
-Your installed game version must match the version supported by the current WG release.
-
-### ⚠️ Game Version Updates
-
-S.T.A.L.K.E.R. 2 is actively updated.
-
-Major game patches can temporarily break individual mods or the entire mod list.
-
-**Do not assume a new S.T.A.L.K.E.R. 2 update is compatible with Borscht until compatibility has been confirmed.**
-
-Always check the current WG release information in the Discord before updating.
-
-
----
-
 ## Distinctive Features
+
+One Mod List with multiple Profiles. So it's like four mod lists in one!
 
 ### 🥣 Highly Modular
 
@@ -121,22 +101,6 @@ You can do that too.
 Want prettier weather, better equipment, quality-of-life improvements, and very little gameplay rebalance?
 
 We can make it happen.
-
-
-### ☢️ Curated for the Zone
-
-Mods aren't included simply because they exist.
-
-Potential additions are considered based on factors such as:
-
-- Compatibility
-- Stability
-- Usefulness
-- Performance
-- Quality
-- Ease of installation and maintenance
-- Interaction with other included mods
-- Whether the mod meaningfully improves the experience
 
 
 ### 🧰 Organized Through Mod Organizer 2
