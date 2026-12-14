@@ -1,108 +1,40 @@
-# 🥣 WISH GRANTER
+# WISH GRANTER
 
 > **A modular Vanilla+ Wabbajack mod list for S.T.A.L.K.E.R. 2: Heart of Chornobyl**
 
 
-
 <img width="2288" height="1287" alt="Banner1" src="https://github.com/user-attachments/assets/6e418e46-e349-488e-ad1e-eb5d4e68aa0d" />
 
+## Useful Links for WISH GRANTER:
 
----
+- [**Installation Guide**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/InstallationGuide.md)
+- [**Known Issues**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/KNOWN_ISSUES.md)
+- [**Troubleshooting**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/TROUBLESHOOTING.md)
+- [**Non-Steam copy of Stalker2 Workaround for WG**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/Non-Steam_Workaround.md)
+- [**Customizing WG**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/CUSTOMIZING_WG.md)
+- [**How to Update WG**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/How_to_Update_WG.md)
+- [**Why Wish Granter uses MO2**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/Why_WG_Uses_MO2.md)
+- [**Support is through the CLIKRAD GROUP Discord Server**](https://discord.gg/ThxBBCzMNG)
 
-## 📚 Table of Contents
+# What is WISH GRANTER?
 
-- [Vision](#vision)
-- [What is Wish Granter?](#what-is-wish-granter)
-- [Compatibility](#compatibility)
-- [Distinctive Features](#distinctive-features)
-- [Mod Organizer 2](#mod-organizer-2)
-- [Included Mods](#included-mods)
-- [Installation and Requirements](#installation-and-requirements)
-- [Customizing WG](#customizing-wg)
-- [Updating WG](#updating-wg)
-- [Support & Community](#support--community)
-- [Troubleshooting](#troubleshooting)
-- [Known Issues](#known-issues)
-- [Performance_Optimization](#performance-optimization)
-- [Credits](#credits)
+**WISH GRANTER (WG)** is a curated **Wabbajack Mod List** for S.T.A.L.K.E.R. 2: Heart of Chornobyl, put together by FinFNS and CLIKRAD.
 
+What makes this Mod List different from others, is that it contains multiple Mod Lists in one through the ModOrganizer2 Profile system:
 
----
-
-## Vision
-
-To provide players with a **deluxe, highly customizable Vanilla+ overhaul** of S.T.A.L.K.E.R. 2: Heart of Chornobyl while preserving the identity, atmosphere, and spirit of the original game.
-
-### Target Audience
-
-Anyone who enjoys S.T.A.L.K.E.R. 2 and wants **more of it**.
-
-More immersion.  
-More quality of life.  
-More variety.  
-More atmosphere.  
-More ways to customize the Zone.
-
-Without requiring you to spend days assembling and maintaining everything yourself.
-
-### Core Strength
-
-**Modularity.**
-
-**WISH GRANTER (WG)** isn't intended to tell you exactly how S.T.A.L.K.E.R. 2 must be played.
-
-It provides a curated collection of compatible mods, an organized Mod Organizer 2 installation, and a tested default configuration.
-
-From there, you decide what kind of Zone you want.
-
-**WG provides the ingredients. You decide what goes in the bowl.**
-
-
----
-
-## What is WISH GRANTER?
-
-**WISH GRANTER** is a curated **Wabbajack Mod List** for S.T.A.L.K.E.R. 2: Heart of Chornobyl.
+- **CLIKRAD's Roadside Cinema**: Focusing on Atmosphere, Immersion, Hardcore Challenge, and Visual Distinction.
+- **Fin's Wish**: A deluxe, feature-rich, moderately challenging, but fun way to play.
+- **Borscht**: A Vanilla+, more relaxed experience to enjoy the story.
 
 The list brings together gameplay improvements, visual enhancements, quality-of-life changes, equipment, immersion mods, fixes, rebalances, and larger overhauls into a single organized installation.
 
-Rather than manually downloading, extracting, restructuring, installing, and maintaining a large collection of S.T.A.L.K.E.R. 2 mods, Wabbajack and Mod Organizer 2 handle much of the tedious work for you.
+Rather than manually downloading, extracting, restructuring, installing, and maintaining a large collection of S.T.A.L.K.E.R. 2 mods yourself, Wabbajack and Mod Organizer 2 handle much of the tedious work for you.
 
-The goal is simple:
-
-> **Spend less time wrestling with mod installation and more time in the Zone.**
-
-WISH GRANTER (WG) provides a recommended default configuration intended to work as a cohesive Vanilla+ experience.
-
-However, that configuration is only the starting point.
-
-Many included mods can be individually enabled or disabled through Mod Organizer 2, allowing experienced users to customize WG considerably.
-
-
----
+***
 
 ## Distinctive Features
 
-One Mod List with multiple Profiles. So it's like four mod lists in one!
-
-### 🥣 Highly Modular
-
-WG is designed around player choice.
-
-Many included mods can be individually enabled or disabled through Mod Organizer 2.
-
-Want something close to Vanilla+?
-
-You can do that.
-
-Want more aggressive gameplay changes?
-
-You can do that too.
-
-Want prettier weather, better equipment, quality-of-life improvements, and very little gameplay rebalance?
-
-We can make it happen.
-
+One Mod List with multiple Profiles. So it's like three mod lists in one!
 
 ### 🧰 Organized Through Mod Organizer 2
 
@@ -113,10 +45,8 @@ This makes it significantly easier to:
 - Enable or disable optional mods
 - Troubleshoot problems
 - Maintain the list
-- Update individual components
 - Experiment with different configurations
 - Keep track of what is actually installed
-
 
 ### 📝 Helpful MO2 Notes
 
@@ -129,7 +59,6 @@ Where appropriate, mods include concise notes explaining:
 - Optional variants
 - Other information worth knowing before enabling it
 
-
 ### 🧪 Tested Default Configurations
 
 WG includes multiple Profiles representing the configuration the list is primarily developed and tested against.
@@ -138,8 +67,7 @@ Casual users can simply use the provided configuration.
 
 Advanced users are encouraged to create their own MO2 profile before experimenting.
 
-
----
+***
 
 ## Mod Organizer 2
 
@@ -153,88 +81,13 @@ The supplied configuration is intended to provide a ready-to-play experience.
 
 MO2 also provides experienced users with significantly more control over their installation.
 
-
 ### Virtual File System
 
 Whenever possible, WG keeps modded files inside the Mod Organizer 2 environment rather than permanently modifying the original game installation.
 
 This helps keep the base game cleaner and makes troubleshooting, updating, and removing mods considerably easier.
 
-
-### Profiles
-
-MO2 profiles allow different configurations of the same installed mod list.
-
-For example:
-
-- CLIKRAD's Roadside Cinema: Focusing on Atmosphere, Immersion, Hardcore Challenge, and Visual Distinction.
-- Fin's Wish: A deluxe, feature-rich, moderately challenging, but fun way to play.
-- Borscht: A Vanilla+, more relaxed experience to enjoy the story.
-- With more Profiles to come!
-
-Before making extensive changes, create a copy of the default profile.
-
-
----
-
-## Included Mods
-
-List of included mods:
-
-https://www.nexusmods.com/games/stalker2heartofchornobyl/collections/mb4pa4/mods
-
-Not every included mod is necessarily enabled by default.
-
-
----
-
-## Installation and Requirements
-
-**[Installation Guide](InstallationGuide.md)**
-
----
-
-## Customizing Borscht
-
-**[CUSTOMIZING WG](CUSTOMIZING_WG.md)**
-
-
----
-
-## Updating Borscht
-
-**[How to Update WG](How_to_Update_WG.md)**
-
----
-
-## Support & Community
-
-WG support and discussion are available through the CLIKRAD GROUP Discord Server.
-https://discord.gg/ThxBBCzMNG
-
-
----
-
-## Troubleshooting
-
-**[Troubleshooting Guide](TROUBLESHOOTING.md)**
-
-
----
-
-## Known Issues
-
-**[Known Issues](KNOWN_ISSUES.md)**
-
----
-
-## Performance Optimization
-
-Recommendations for visual settings and how to get the most out of your hardware.
-
-**[Performance_Optimization](Performance_Optimization.md)**
-
----
+***
 
 ## Credits
 
@@ -245,15 +98,13 @@ Recommendations for visual settings and how to get the most out of your hardware
 - **Hunlight**: Master Balancer and our playtester-in-chief.
 - With many other supporters from CLIKRAD's Discord Server
 
-
 ### Mod Authors
 
-Borscht would not exist without the work of the many S.T.A.L.K.E.R. 2 mod authors whose creations make up the list.
+WG would not exist without the work of the many S.T.A.L.K.E.R. 2 mod authors whose creations make up the list.
 
 **All credit for individual mods belongs to their respective authors.**
 
 Please support the original mod authors by visiting their mod pages, endorsing their work, reporting bugs appropriately, and reading their documentation.
-
 
 ### Tools & Community
 
@@ -265,17 +116,16 @@ Special thanks to the developers and contributors behind:
 - The S.T.A.L.K.E.R. modding community
 - Everyone helping test the Mod List
 
-
----
+***
 
 # ☢️ Good hunting, Stalker.
 
 If you want to buy us a coffee:
 
-https://ko-fi.com/finfns 
+<https://ko-fi.com/finfns>\
 for those who appreciate the Mod List's creation and upkeep.
 
-and/or, 
+and/or,
 
-https://www.patreon.com/cw/clikradproductions 
+<https://www.patreon.com/cw/clikradproductions>\
 for those who appreciate Roadside Cinema and Clikrad's high quality videos
