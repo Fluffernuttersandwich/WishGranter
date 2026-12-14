@@ -5,7 +5,7 @@
 Welcome to the **Wish Granter (WG) Mod List Installation Guide** for
 **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
 
-WG is a modular **Vanilla+ Wabbajack Mod List** using **Mod
+WG is a modular **Wabbajack Mod List** using **Mod
 Organizer 2 (MO2)**. 
 
 It is designed to improve and expand the Zone while
@@ -61,7 +61,7 @@ Please see the unofficial "Non-Steam_Workaround.md" on the GitHub for how to use
 https://github.com/Fluffernuttersandwich/WishGranter/blob/main/Non-Steam_Workaround.md
 
 If you want to donate a copy from a different Platform like GOG, or help me figure it out for the Wabbajack installer, I'd be grateful.
-It would require a Pull Request from Wabbajack's GitHub to work like how I set up this one for Steam:
+It would require a Pull Request from Wabbajack's GitHub to work like how I set up this one up for Steam:
 https://github.com/wabbajack-tools/wabbajack/pull/2963
 
 ------------------------------------------------------------------------
@@ -100,9 +100,9 @@ Steam > Stalker2 > Manage button (gearwheel icon) > Properties > Updates > set A
 
 This step protects your game from automatic updates breaking your mod list and saved game!
 
-Wait until FinFNS updates to the latest game version and pushes a new Revision for WG! 
+Wait until we update to the latest game version and/or push a new Revision for WG! 
 
-When he gives you the all-clear, manually update Stalker2 through Steam, then WG through Wabbajack.
+When we give you the all-clear, manually update Stalker2 through Steam, then WG through Wabbajack.
 
 
 ## 🟣 Step 1 -- Remove Steam Workshop Mods
@@ -131,7 +131,7 @@ content.
 > An empty `~mods` folder does **not** by itself prove that
 > your game is unmodded. Steam Workshop content is stored separately.
 
-Do not subscribe to Steam Workshop mods while using this Mod List.
+Do not subscribe to Steam Workshop mods while using the WG Mod List.
 
 
 <img width="1652" height="570" alt="image" src="https://github.com/user-attachments/assets/bf5d9c36-7174-4d32-a3c4-65aaa1a23eee" />
