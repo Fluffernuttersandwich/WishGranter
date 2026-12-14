@@ -1,11 +1,11 @@
-# 🥣 Borscht Mod List -- Installation Guide
+# 🥣 WISH GRANTER Mod List -- Installation Guide
 
 ## 📌 Overview
 
-Welcome to the **Borscht Mod List Installation Guide** for
+Welcome to the **Wish Granter (WG) Mod List Installation Guide** for
 **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
 
-Borscht is a modular **Vanilla+ Wabbajack Mod List** using **Mod
+WG is a modular **Vanilla+ Wabbajack Mod List** using **Mod
 Organizer 2 (MO2)**. 
 
 It is designed to improve and expand the Zone while
@@ -21,9 +21,9 @@ _I do not currently support Linux installations, but if you want to try and make
 
 
 If you can comfortably run vanilla **S.T.A.L.K.E.R. 2**, you should have
-a reasonable starting point for Borscht.
+a reasonable starting point for WG.
 
-Some of the optional mods (like the ReShades) may be more demanding than the vanilla game.
+Some of the optional mods (like the ReShades) and A-Life mods may be more demanding than the vanilla game.
 
 
 ### Recommended
@@ -31,16 +31,16 @@ Some of the optional mods (like the ReShades) may be more demanding than the van
 -   SSD strongly recommended
 -   16 GB of system memory (RAM) minimum; more is recommended for S.T.A.L.K.E.R. 2
 -   GPU with 8GB+ of VRAM
--   Enough free disk space for S.T.A.L.K.E.R. 2, Borscht, and Wabbajack
+-   Enough free disk space for S.T.A.L.K.E.R. 2, WG, and Wabbajack
     download archives
 
 
-Borscht is an 8GB download, and unzipped is another 8GB. 
+WG is an 8GB download, and unzipped is another 8GB. 
 
 
 ## 🛠️ Required Software
 
-Before installing Borscht, please make sure you have the following installed:
+Before installing WG, please make sure you have the following installed:
 
 
 ### ✅ Microsoft Visual C++ Redistributable (x64) and .NET
@@ -57,11 +57,13 @@ If you already have it installed, you can skip this step.
 
 ### ✅ S.T.A.L.K.E.R. 2: Heart of Chornobyl
 
-Borscht requires a legitimate **Steam** installation of S.T.A.L.K.E.R. 2: Heart of Chornobyl.
+WG requires a legitimate **Steam** installation of S.T.A.L.K.E.R. 2: Heart of Chornobyl.
 
 The game must be installed and updated before installing the mod list.
 
-Currently I only support **Steam** installations. I do not have Stalker2 from other retailers to test. 
+Currently we only officially support **Steam** installations. I do not have Stalker2 from other retailers to test. 
+
+Please see the unofficial "Non-Steam_Workaround.md" on the GitHub for how to use this Mod List with Stalker2 from other retailers.
 
 If you want to donate a copy from a different Platform like GOG, or help me figure it out, I'd be grateful.
 It would require a Pull Request from Wabbajack's GitHub to work like how I set up this one for Steam:
@@ -80,16 +82,16 @@ S.T.A.L.K.E.R. 2 before.
 > that your installation is clean.
 
 
-Borscht cannot reliably manage mods that are being loaded outside of its
+WG cannot reliably manage mods that are being loaded outside of its
 MO2 environment.
 
 
 > [!CAUTION]
 >
-> **Borscht expects a clean, unmodded S.T.A.L.K.E.R. 2 installation.**
+> **WG expects a clean, unmodded S.T.A.L.K.E.R. 2 installation.**
 >
 > Mods left behind by **Steam Workshop, Vortex, or manual installation**
-> can load outside of Borscht's MO2 setup and cause conflicts that MO2
+> can load outside of WG's MO2 setup and cause conflicts that MO2
 > cannot properly manage or troubleshoot.
 
 
@@ -103,9 +105,9 @@ Steam > Stalker2 > Manage button (gearwheel icon) > Properties > Updates > set A
 
 This step protects your game from automatic updates breaking your mod list and saved game!
 
-Wait until FinFNS updates to the latest game version and pushes a new Revision for Borscht! 
+Wait until FinFNS updates to the latest game version and pushes a new Revision for WG! 
 
-When he gives you the all-clear, manually update Stalker2 through Steam, then Borscht through Wabbajack.
+When he gives you the all-clear, manually update Stalker2 through Steam, then WG through Wabbajack.
 
 
 ## 🟣 Step 1 -- Remove Steam Workshop Mods
@@ -134,8 +136,7 @@ content.
 > An empty `~mods` folder does **not** by itself prove that
 > your game is unmodded. Steam Workshop content is stored separately.
 
-Do not subscribe to Steam Workshop mods while using the official Borscht
-configuration unless Borscht specifically instructs you to do so.
+Do not subscribe to Steam Workshop mods while using this Mod List.
 
 
 <img width="1652" height="570" alt="image" src="https://github.com/user-attachments/assets/bf5d9c36-7174-4d32-a3c4-65aaa1a23eee" />
@@ -158,9 +159,9 @@ If you have **ever used Vortex** to mod S.T.A.L.K.E.R. 2:
 
 
 > [!CAUTION]
-> Do not use Vortex to manage S.T.A.L.K.E.R. 2 while using Borscht.
+> Do not use Vortex to manage S.T.A.L.K.E.R. 2 while using WG.
 >
-> Files deployed by Vortex exist outside Borscht's MO2 management and
+> Files deployed by Vortex exist outside WG's MO2 management and
 > can create conflicts that are difficult to identify.
 
 <img width="2652" height="1118" alt="image" src="https://github.com/user-attachments/assets/1446e6d3-4d3e-4f4d-bf1c-3c7613226d26" />
@@ -185,7 +186,7 @@ Stalker2\Content\Paks\~mods\
 ```
 
 The vanilla game's `~mods` folder should contain **no manually installed
-mods** before using Borscht.
+mods** before using WG.
 
 Look for files such as:
 
@@ -206,8 +207,8 @@ and any mod folders/packages you previously installed manually.
 > **Open the folder and check it yourself.**
 
 
-Borscht will manage its own mod files through MO2. Do not manually copy
-Borscht's PAK files into the vanilla `~mods` directory.
+WG will manage its own mod files through MO2. Do not manually copy
+WG's PAK files into the vanilla `~mods` directory.
 
 
 <img width="2432" height="586" alt="image" src="https://github.com/user-attachments/assets/60f9d9ac-0a34-4119-bd5e-bc862f6ee826" />
@@ -250,7 +251,7 @@ After removing Steam Workshop, Vortex, and manually installed mods:
 9.  Exit the game.
 
 If the vanilla game does not launch correctly, **stop here and fix the
-vanilla installation before installing Borscht**.
+vanilla installation before installing WG**.
 
 This gives us a known-good baseline for troubleshooting.
 
@@ -260,7 +261,7 @@ This gives us a known-good baseline for troubleshooting.
 
 ------------------------------------------------------------------------
 
-# 🌐 Step 5 -- Nexus Mods Account
+# 🌐 Step 5 -- NexusMods Account
 
 Create or sign into your Nexus Mods account:
 
@@ -293,7 +294,7 @@ https://www.wabbajack.org/
 > Older versions of Wabbajack will not find the Stalker2 game, you must download the very latest version!
 
 
-Open Wabbajack and sign into **Nexus Mods** when prompted.
+Open Wabbajack and sign into **NexusMods** when prompted.
 
 
 <img width="2136" height="970" alt="image" src="https://github.com/user-attachments/assets/eb91534e-1664-452d-b24f-8921a4f32fe0" />
@@ -303,7 +304,7 @@ Open Wabbajack and sign into **Nexus Mods** when prompted.
 > [!TIP]
 > Keep Wabbajack and your mod list outside Windows-protected folders.
 
-Avoid installing Borscht into locations such as:
+Avoid installing WG into locations such as:
 
 ``` text
 C:\Program Files\
@@ -330,49 +331,49 @@ D:\Wabbajack
 <img width="1414" height="748" alt="image" src="https://github.com/user-attachments/assets/10369f77-189e-4009-a204-d78c112d7fe0" />
 
 
-Do **not** use your S.T.A.L.K.E.R. 2 game directory as the Borscht
+Do **not** use your S.T.A.L.K.E.R. 2 game directory as the WG
 installation location. 
 
 Do not run the wabbajack.exe from your game directory either!
 
 ------------------------------------------------------------------------
 
-# 📁 Step 7 -- Create the Borscht Installation Folder
+# 📁 Step 7 -- Create the WG Installation Folder
 
 A simple folder near the root of an SSD is recommended.
 
 Choose one like the Examples below:
 
 ``` text
-C:\Wabbajack_ModLists\Borscht
+C:\Wabbajack_ModLists\Wish_Granter
 or
-D:\Wabbajack_ModLists\Borscht
+D:\Wabbajack_ModLists\Wish_Granter
 or
-E:\Borscht
+E:\Wish_Granter
 ```
 
-Your Wabbajack folder, Borscht installation folder, and vanilla S.T.A.L.K.E.R. 2 installation are all **separate locations**.
+Your Wabbajack folder, WG installation folder, and vanilla S.T.A.L.K.E.R. 2 installation are all **separate locations**.
 
 ------------------------------------------------------------------------
 
-# ⬇️ Step 8 -- Install Borscht
+# ⬇️ Step 8 -- Install WG
 
-### Borscht is available in the Wabbajack application's Gallery.
+### WG is available in the Wabbajack application's Gallery.
 
 1.  Open the **Wabbajack** application by running wabbajack.exe.
 2.  Browse Modlists.
 3.  Games Dropdown: Satalker2
-4.  Download and Install Borscht.
-5.  Select and/or create the Installation folder for Borscht.
+4.  Download and Install WG.
+5.  Select and/or create the Installation folder for WG.
 
 Choose the folder you created in Step 7, like the Examples below:
 
 ``` text
-C:\Wabbajack_ModLists\Borscht
+C:\Wabbajack_ModLists\Wish_Granter
 or
-D:\Wabbajack_ModLists\Borscht
+D:\Wabbajack_ModLists\Wish_Granter
 or
-E:\Borscht
+E:\Wish_Granter
 ```
 
 Wabbajack will automatically populate a **Download Location** for the original mod
@@ -381,11 +382,11 @@ archives.
 Example:
 
 ``` text
-C:\Wabbajack_ModLists\Borscht\downloads
+C:\Wabbajack_ModLists\Wish_Granter\downloads
 or
-D:\Wabbajack_ModLists\Borscht\downloads
+D:\Wabbajack_ModLists\Wish_Granter\downloads
 or
-E:\Borscht\downloads
+E:\Wish_Granter\downloads
 ```
 
 > [!WARNING]
@@ -410,12 +411,12 @@ Click **Install** and allow Wabbajack to complete.
 ### 💎 Nexus Premium Account
 
 -   "One-touch" download process. Downloads are automated
--   Faster download speeds. It should take 2-20 minutes based on your network speed.
+-   Faster download speeds. It should take 5-60 minutes based on your network speed.
 
 ### 🆓 Nexus Free Account
 
 -   Nexus downloads require you to manually click through each download page one at a time.
--   Expect considerably more clicking and slower download speeds.
+-   Expect considerably more clicking and much slower download speeds.
 -   This will take you hours to click through.
 
 
@@ -429,8 +430,8 @@ Download and Installation speed and effort depends on your account type, connect
 
 First:
 
-1.  Wait a few minutes.
-2.  Run the Borscht download and installation process again from the Wabbajack application. Using the **same installation and
+1.  Wait a few minutes. Sometimes Nexus has a hiccup and a mod is temporarily unavailable.
+2.  Run the WG download and installation process again from the Wabbajack application. Using the **same installation and
     download paths**.
 
 
@@ -438,21 +439,21 @@ Wabbajack will reuse files that were already downloaded successfully.
 
 
 If a required archive has been removed or replaced by a mod author,
-Borscht itself may need an update before Wabbajack can complete the
-installation.
+WG itself may need an update before Wabbajack can complete the
+installation. Let us know in the Discord!
 
 
 ## ❌ Game File Source Missing
 
 A missing game-file/source error can indicate that the installed game
-version does not match the version expected by the current Borscht
+version does not match the version expected by the current WG
 release.
 
 Confirm:
 
 -   Steam has finished Installing/Updating S.T.A.L.K.E.R. 2
 -   You own a legitimate copy of the game (we will not help you with pirated versions!)
--   The Borscht release supports your currently installed game version
+-   The WG release supports your currently installed game version
 -   Steam verification completed successfully
 
 ------------------------------------------------------------------------
@@ -462,7 +463,7 @@ Confirm:
 When Wabbajack reports that installation completed successfully, close
 Wabbajack.
 
-Navigate to your Borscht installation and run:
+Navigate to your WG installation and run:
 
 ``` text
 ModOrganizer.exe
@@ -470,7 +471,7 @@ ModOrganizer.exe
 
 ------------------------------------------------------------------------
 
-# ▶️ Step 9 -- Launch Borscht Through MO2
+# ▶️ Step 9 -- Launch WG Through MO2
 
 On first launch, MO2 may ask about Nexus/NXM integration. 
 Accept the association when appropriate. 
@@ -479,33 +480,33 @@ This simply tells NexusMods that you want this instance of MO2 to be able to dow
 
 In MO2:
 
-1.  Confirm the **Borscht** profile is selected.
+1.  Confirm the **WG** profile is selected.
 2.  Confirm **S.T.A.L.K.E.R. 2: Heart of Chornobyl** is selected in the
     executable dropdown.
 3.  Click **Run**.
 
 > [!IMPORTANT]
 >
-> ALWAYS launch Borscht through Mod Organizer 2.
+> ALWAYS launch WG through Mod Organizer 2.
 >
 > Steam may be running in the background,
-> but **MO2 should initiate the Borscht game launch**.
+> but **MO2 should initiate the WG game launch**.
 >
 > Do _not_ launch the game from a normal Steam shortcut, desktop
 > S.T.A.L.K.E.R. 2 shortcut, or the game's executable when you intend to
-> play Borscht. Doing that will load the vanilla game.
+> play WG. Doing that will load the vanilla game.
 
-💡 You may want to pin Borscht's `ModOrganizer.exe` to your taskbar or
+💡 You may want to pin WG's `ModOrganizer.exe` to your taskbar or
 create a convenient shortcut.
 
 ------------------------------------------------------------------------
 
 # 🎮 MO2 Profiles
 
-Borscht is designed to be modular, and MO2 profiles make experimentation
+WG is designed to be modular, and MO2 profiles make experimentation
 much safer.
 
-### **Borscht**
+### **WG**
 
 This is the official configuration shipped with the list. Keep this
 profile available as your clean reference configuration.
@@ -518,24 +519,24 @@ In MO2:
 Profile Dropdown → Manage
 ```
 
-Copy the supplied **Borscht** profile and rename it as you like.
+Copy the supplied **WG** profile and rename it as you like.
 
 Examples:
 
 ``` text
-Borscht
-Borscht - Personal
-Borscht - Testing
+Clikrad's Roadside Cinema
+[NoDelete]Clikrad's Roadside Cinema - Personal
+[NoDelete]Clikrad's Roadside Cinema - Testing
 ```
 
 This gives you a sandbox for enabling, disabling, or experimenting with
-mods while preserving the official Borscht configuration.
+mods while preserving the official WG configuration Profiles.
 
 ------------------------------------------------------------------------
 
-# ⚙️ Understanding the Borscht Mod List
+# ⚙️ Understanding the WG Mod List
 
-Borscht is intended to be more modular than a traditional locked-down
+WG is intended to be more modular than a traditional locked-down
 overhaul.
 
 Pay attention to:
@@ -555,11 +556,11 @@ Pay attention to:
 Cursor-hover over MO2 Notes when additional information is available.
 
 > [!TIP]
-> Read highlighted warnings before enabling or disabling unfamiliar mods.
+> Read highlighted Notes and warning pop-ups before enabling or disabling unfamiliar mods.
 
 ------------------------------------------------------------------------
 
-# 🧪 Customizing Borscht
+# 🧪 Customizing WG
 
 You are welcome to customize the list.
 
@@ -574,12 +575,12 @@ However, some mods:
 
 ### Best Practices
 
--   Never enable/disable mods while the game is running
+-   Never enable/disable/delete mods while the game is running
 -   Only make major mod changes before starting a serious
     playthrough
 -   Use a test save when experimenting
--   Keep the official **Borscht** profile intact
--   Use **Borscht - Personal** or another copied profile for
+-   Keep the official **WG** Profiles intact
+-   Use **[NoDelete]WG - Personal** or another copied profile for
     customization
 
 ------------------------------------------------------------------------
@@ -589,16 +590,16 @@ However, some mods:
 Advanced users may add additional mods through MO2.
 
 > [!WARNING]
-> Support is provided against the _official_ Borscht Profile configuration only!
+> Support is provided against the _official_ WG Profile configurations only!
 >
-> You are welcome to customize Borscht, but if you encounter a problem
-> you may be asked to reproduce it using the unmodified/default Borscht
-> profile before troubleshooting can continue.
+> You are welcome to customize WG, but if you encounter a problem
+> you may be asked to reproduce it using the unmodified/default WG
+> profiles before troubleshooting can continue.
 
 Do **not** manually install your additional mods into the vanilla game's
 `~mods` folder.
 
-Keep them inside Borscht/MO2 so that their presence is visible and
+Keep them inside WG/MO2 so that their presence is visible and
 manageable.
 
 ### ⚠️ Do Not Blindly Update Individual Mods
@@ -612,24 +613,24 @@ A newer release may:
 -   Mess up existing and functional folder structure
 -   Require a newer game version
 -   Add or remove dependencies
--   Conflict with another Borscht mod
+-   Conflict with another WG mod
 -   Require changes elsewhere in the list
 
 Unless you know what you are doing, use the version supplied by the
-current Borscht release and allow the **Borscht list update** to handle
+current WG release and allow the **WG list updates** to handle
 tested mod updates.
 
 ------------------------------------------------------------------------
 
-# 🔄 Updating Borscht
+# 🔄 Updating WG
 
 Before updating:
 
-1.  Read the Borscht changelog in the Discord's #borscht-updates channel or NexusMods Collection page.
+1.  Read the WG changelog in the Discord's #WG-updates channel or NexusMods Collection page.
 2.  Pay attention to warnings about save compatibility. Updating the list may require a New Save!
 3.  Close MO2 and S.T.A.L.K.E.R. 2.
 4.  Open Wabbajack.
-5.  Install the new Borscht release using the **same Borscht
+5.  Install the new WG release using the **same WG
     installation location**.
 6.  Allow Wabbajack to update the list.
 
@@ -654,7 +655,7 @@ See:
 
 ➡️ **[TROUBLESHOOTING.md](TROUBLESHOOTING.md)**
 
-When asking for help, first test against the official/default Borscht
+When asking for help, first test against the official/default WG
 profile whenever possible.
 
 ## Before Asking for Support
@@ -669,49 +670,49 @@ Confirm all of the following:
 -   [ ] You are not using an Engine.ini file from AppData
 -   [ ] I verified the game through Steam.
 -   [ ] Vanilla S.T.A.L.K.E.R. 2 launches successfully.
--   [ ] Borscht is installed outside Windows-protected folders.
--   [ ] Borscht is **not** installed inside the S.T.A.L.K.E.R. 2 game
+-   [ ] WG is installed outside Windows-protected folders.
+-   [ ] WG is **not** installed inside the S.T.A.L.K.E.R. 2 game
     directory.
--   [ ] I launch Borscht through its _included_ Mod Organizer 2.
--   [ ] I tested the issue using the official/default Borscht profile.
+-   [ ] I launch WG through its _included_ Mod Organizer 2.
+-   [ ] I tested the issue using the official/default WG profile.
 
 ------------------------------------------------------------------------
 
-# 🗑️ Uninstalling Borscht
+# 🗑️ Uninstalling WG
 
-Because Borscht is managed separately from the vanilla game, removing
+Because WG is managed separately from the vanilla game, removing
 the list should generally be straightforward.
 
 1.  Close S.T.A.L.K.E.R. 2.
 2.  Close Mod Organizer 2.
-3.  Delete the Borscht installation folder.
+3.  Delete the WG installation folder.
 
 If your download archives are stored elsewhere, delete those separately
 only if you no longer want them.
 
-Your vanilla S.T.A.L.K.E.R. 2 installation should remain separate.
+Your vanilla S.T.A.L.K.E.R. 2 installation should remain separate and clean.
 
-If you manually changed the vanilla game directory outside of Borscht,
-those changes are **not** automatically removed by deleting Borscht.
+If you manually changed the vanilla game directory outside of WG,
+those changes are **not** automatically removed by deleting WG.
 
 ------------------------------------------------------------------------
 
 # 🧠 Final Notes
 
-Borscht is built around a simple idea:
+WG is built around a simple idea:
 
 > **Keep the vanilla game clean. Let MO2 manage the mods in its virtual file system.**
 
 For the smoothest experience:
 
 -   Keep Steam Workshop mods unsubscribed
--   Keep Vortex away from the Borscht setup
+-   Keep Vortex away from the WG setup
 -   Keep manually installed mods out of the vanilla `~mods` folder
--   Launch through Borscht's MO2
+-   Launch through WG's MO2
 -   Use copied MO2 profiles when experimenting
 -   Read mod Notes before changing unfamiliar options
--   Let Borscht updates handle tested mod-version changes
+-   Let WG updates handle tested mod-version changes
 
 Welcome to the Zone.
 
-🥣 **Enjoy your Borscht.**
+🥣 **Enjoy your experience with WISH GRANTER.**
