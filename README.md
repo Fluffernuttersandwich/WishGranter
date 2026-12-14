@@ -4,7 +4,8 @@
 
 
 
-<img width="1254" height="1254" alt="Borscht1" src="https://github.com/user-attachments/assets/47bcb6c8-a659-4871-b613-0a9ed977933e" />
+<img width="2288" height="1287" alt="Banner1" src="https://github.com/user-attachments/assets/6e418e46-e349-488e-ad1e-eb5d4e68aa0d" />
+
 
 ---
 
