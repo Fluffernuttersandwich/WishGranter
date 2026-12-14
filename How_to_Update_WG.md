@@ -8,7 +8,9 @@ Although the vast majority of mod list updates are save-safe,
 there is **NO GUARANTEE** that you can update WG and safely
 continue an existing save.
 
-If you are happy with your current playthrough, **stay on your current
+### FinFNS will post if updates were confirmed to be save-safe on Clikrad's Discord Server.
+
+But, if you are happy with your current playthrough, **you could just stay on your current
 revision until you are ready to start a new game.**
 
 Major changes to: 
@@ -90,7 +92,7 @@ Examples:
 
 When in doubt:
 
-**Major WG Revision = Consider Starting Fresh**
+**Major WG Revision = Fresh Save**
 
 You are never required to update simply because a newer revision exists.
 
