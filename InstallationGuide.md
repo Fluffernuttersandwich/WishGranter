@@ -346,11 +346,11 @@ A simple folder near the root of an SSD is recommended.
 Choose one like the Examples below:
 
 ``` text
-C:\Wabbajack_ModLists\Wish_Granter
+C:\Wabbajack_ModLists\WishGranter
 or
-D:\Wabbajack_ModLists\Wish_Granter
+D:\Wabbajack_ModLists\WishGranter
 or
-E:\Wish_Granter
+E:\WishGranter
 ```
 
 Your Wabbajack folder, WG installation folder, and vanilla S.T.A.L.K.E.R. 2 installation are all **separate locations**.
@@ -363,18 +363,18 @@ Your Wabbajack folder, WG installation folder, and vanilla S.T.A.L.K.E.R. 2 inst
 
 1.  Open the **Wabbajack** application by running wabbajack.exe.
 2.  Browse Modlists.
-3.  Games Dropdown: Satalker2
+3.  Games Dropdown: Stalker2
 4.  Download and Install WG.
 5.  Select and/or create the Installation folder for WG.
 
 Choose the folder you created in Step 7, like the Examples below:
 
 ``` text
-C:\Wabbajack_ModLists\Wish_Granter
+C:\Wabbajack_ModLists\WishGranter
 or
-D:\Wabbajack_ModLists\Wish_Granter
+D:\Wabbajack_ModLists\WishGranter
 or
-E:\Wish_Granter
+E:\WishGranter
 ```
 
 Wabbajack will automatically populate a **Download Location** for the original mod
@@ -383,11 +383,11 @@ archives.
 Example:
 
 ``` text
-C:\Wabbajack_ModLists\Wish_Granter\downloads
+C:\Wabbajack_ModLists\WishGranter\downloads
 or
-D:\Wabbajack_ModLists\Wish_Granter\downloads
+D:\Wabbajack_ModLists\WishGranter\downloads
 or
-E:\Wish_Granter\downloads
+E:\WishGranter\downloads
 ```
 
 > [!WARNING]
