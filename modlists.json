@@ -17,7 +17,7 @@
     "DisplayVersionOnlyInInstallerView": false,
     "force_down": true,
     "links": {
-      "image": "https://github.com/Fluffernuttersandwich/WishGranter/blob/main/assets/Banner1.png?raw=true.jpg",
+      "image": "https://raw.githubusercontent.com/Fluffernuttersandwich/WishGranter/main/assets/Banner1.png",
       "readme": "https://github.com/Fluffernuttersandwich/WishGranter",
       "download": "https://authored-files.wabbajack.org/Borscht.wabbajack_a712e318-2a7b-48ec-89b6-405231dfc9e3",
       "machineURL": "WishGranter",
