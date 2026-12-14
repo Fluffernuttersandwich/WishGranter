@@ -290,17 +290,10 @@ https://www.wabbajack.org/
 > Older versions of Wabbajack will not find the Stalker2 game, you must download the very latest version!
 
 
-Open Wabbajack and sign into **NexusMods** when prompted.
-
-
-<img width="2136" height="970" alt="image" src="https://github.com/user-attachments/assets/eb91534e-1664-452d-b24f-8921a4f32fe0" />
-
-
-
 > [!TIP]
 > Keep Wabbajack and your mod list outside Windows-protected folders.
 
-Avoid installing WG into locations such as:
+**_Avoid_** installing Wabbajack/WG into locations such as:
 
 ``` text
 C:\Program Files\
@@ -330,7 +323,13 @@ D:\Wabbajack
 Do **not** use your S.T.A.L.K.E.R. 2 game directory as the WG
 installation location. 
 
-Do not run the wabbajack.exe from your game directory either!
+Do **not** run the wabbajack.exe from your game directory either!
+
+After installing Wabbajack, open Wabbajack and sign into **NexusMods** when prompted.
+
+
+<img width="2136" height="970" alt="image" src="https://github.com/user-attachments/assets/eb91534e-1664-452d-b24f-8921a4f32fe0" />
+
 
 ------------------------------------------------------------------------
 
