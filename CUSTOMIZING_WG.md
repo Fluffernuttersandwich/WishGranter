@@ -1,4 +1,4 @@
-# 🥣 WISH GRANTER – Saving Profiles, Sharing Setups, and Adding Your Own Mods
+# Saving Profiles, Sharing Setups, and Adding Your Own Mods
 
 WISH GRANTER (WG) is designed to be highly modular. Mod Organizer 2 (MO2) makes it easy to:
 
