@@ -236,14 +236,12 @@ If it contains an Engine.ini file, you must delete it!
 After removing Steam Workshop, Vortex, and manually installed mods:
 
 1.  Open **Steam**.
-2.  Right-click **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
-3.  Select **Properties**.
-4.  Select **Installed Files**.
-5.  Select **Verify integrity of game files**. It might/might-not download anything.
-6.  Allow Steam to complete the verification (and download if it happens).
-7.  Launch S.T.A.L.K.E.R. 2 **directly from Steam once**.
-8.  Reach the main menu.
-9.  Exit the game.
+2.  Steam > Stalker2 > Manage (gearwheel icon) > Properties > Installed Files.
+3.  Select **Verify integrity of game files**. It might/might-not download missing files.
+4.  Allow Steam to complete the verification (and download if it happens).
+5.  Launch S.T.A.L.K.E.R. 2 **directly from Steam once**.
+6.  Reach the main menu.
+7.  Exit the game.
 
 If the vanilla game does not launch correctly, **stop here and fix the
 vanilla installation before installing WG**.
@@ -258,7 +256,7 @@ This gives us a known-good baseline for troubleshooting.
 
 # 🌐 Step 5 -- NexusMods Account
 
-Create or sign into your Nexus Mods account:
+Create and/or sign into your Nexus Mods account:
 
 https://users.nexusmods.com/register
 
@@ -273,6 +271,9 @@ https://users.nexusmods.com/register
 -   Wabbajack can still be used
 -   Nexus downloads require manual confirmation
 -   Installation will take considerably longer
+
+
+Our recommendation is purchasing one-month of Premium, download this mod list, and any others you're interested in, then cancel the subscription.
 
 ------------------------------------------------------------------------
 
