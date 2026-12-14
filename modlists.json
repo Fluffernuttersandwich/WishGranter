@@ -1,8 +1,8 @@
 [
   {
-    "title": "Borscht",
+    "title": "WishGranter",
     "description": "A modular Vanilla\u002B Wabbajack mod list for S.T.A.L.K.E.R. 2: Heart of Chornobyl.",
-    "author": "FinFNS",
+    "author": "FinFNS & CLIKRAD",
     "maintainers": [
       "github/Fluffernuttersandwich"
     ],
@@ -13,15 +13,15 @@
     ],
     "nsfw": false,
     "utility_list": false,
-    "image_contains_title": true,
+    "image_contains_title": false,
     "DisplayVersionOnlyInInstallerView": false,
     "force_down": true,
     "links": {
-      "image": "https://raw.githubusercontent.com/Fluffernuttersandwich/Borscht/refs/heads/main/assets/Borscht_Gallery_1600x900.jpg",
-      "readme": "https://github.com/Fluffernuttersandwich/Borscht",
+      "image": "https://github.com/Fluffernuttersandwich/WishGranter/blob/main/assets/Banner1.png?raw=true.jpg",
+      "readme": "https://github.com/Fluffernuttersandwich/WishGranter",
       "download": "https://authored-files.wabbajack.org/Borscht.wabbajack_a712e318-2a7b-48ec-89b6-405231dfc9e3",
-      "machineURL": "Borscht",
-      "discordURL": "https://discord.gg/Ay2pVZHE7S",
+      "machineURL": "WishGranter",
+      "discordURL": "https://discord.gg/ThxBBCzMNG",
       "websiteURL": "",
       "nexusCollection": {
         "collectionId": "527009",
