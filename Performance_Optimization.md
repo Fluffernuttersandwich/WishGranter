@@ -1,11 +1,11 @@
-# Borscht --- Performance Optimization Guide
+# WISH GRANTER --- Performance Optimization Guide
 
 S.T.A.L.K.E.R. 2 is a demanding Unreal Engine 5 game. At some point,
 almost everyone is going to stare at their FPS counter and wonder where
 all their frames wandered off to.
 
 Before installing performance tweaks, replacing DLLs, 
-or blaming Borscht, start with the boring
+or blaming WISH GRANTER (WG), start with the boring
 answer:
 
 > **Establish a stable baseline first. Optimize second. Add expensive
@@ -28,7 +28,7 @@ just another quality preset. Your GPU does not care about your feelings.
 ### Example: RTX 3080 at 1440p
 
 Suppose your system has an Intel Core i9-13700KF, 32 GB DDR5-6600, an
-NVIDIA RTX 3080, and an NVMe SSD.
+NVIDIA RTX 3080, and an NVME SSD.
 
 What overall quality preset should you start with for a 1440p / 60 FPS
 target?
@@ -95,7 +95,7 @@ wildly bouncing between 70 and 120 FPS.
 
 ## 🎨 Shader Compilation --- Let It Finish
 
-Yes, Shader Compilation is annoying.
+Yes, waiting for the Shader Compilation is annoying.
 
 **Let it finish.**
 
@@ -179,7 +179,7 @@ inserting generated frames between traditionally rendered frames.
 What it **cannot** do is magically transform poor underlying performance
 into excellent responsiveness.
 
-### Borscht Rule of Thumb
+### WG Rule of Thumb
 
 > 🎯 **Get the game feeling reasonably responsive without Frame
 > Generation first. Then enable Frame Generation.**
@@ -189,9 +189,9 @@ holding everything together.
 
 ------------------------------------------------------------------------
 
-## 🔦 Flashlight Artifacts With Frame Generation
+## 🔦 Artifacts With Frame Generation
 
-Some configurations can exhibit flashlight-related visual artifacts
+Some configurations can exhibit visual artifacts
 while Frame Generation is enabled.
 
 A commonly reported workaround is:
@@ -206,24 +206,24 @@ graphics setting.
 
 ------------------------------------------------------------------------
 
-# Borscht-Specific Graphics Advice
+# WG-Specific Graphics Advice
 
-Borscht may provide or support a carefully tested graphics stack
-including components such as **Ultra+**, ReShade/PRZ, RenoDX,
+WG may provide or support a carefully tested graphics stack
+including components such as **Ultra+**, ReShade/PRZ, LUTs, RenoDX,
 Streamline, and DLSS-related components.
 
 ## ⚠️ Do Not Install Random Engine.ini Performance Tweaks
 
-Borscht's graphics stack is intentionally configured.
+WG's graphics stack is intentionally configured.
 
 Do not assume that an `Engine.ini` advertised as an FPS boost, stutter
-fix, UE5 optimization, or input-lag fix belongs in Borscht.
+fix, UE5 optimization, or input-lag fix belongs in WG.
 
 Old Unreal Engine commands, incompatible tweaks, duplicated settings,
 and conflicting graphics mods can make performance **worse**, introduce
 visual problems, or interfere with Ultra+.
 
-If Borscht's installation instructions tell you that an existing
+If WG's installation instructions tell you that an existing
 `Engine.ini` must be removed, **remove it**.
 
 ------------------------------------------------------------------------
@@ -232,9 +232,9 @@ If Borscht's installation instructions tell you that an existing
 
 Do not use tools such as **DLSS Swapper**, manually replace DLSS DLLs,
 or mix Streamline components unless specifically instructed by the
-Borscht documentation.
+WG documentation.
 
-Borscht may provide specific tested versions of DLSS Super Resolution,
+WG may provide specific tested versions of DLSS Super Resolution,
 Frame Generation, Ray Reconstruction / Neural Rendering components,
 NVIDIA Streamline, and RenoDX integrations.
 
@@ -245,7 +245,7 @@ configuration.**
 
 ## ✨ Performance Has a Price
 
-Borscht may include optional visual enhancements because they can make
+WG may include optional visual enhancements because they can make
 the Zone look fantastic.
 
 They are still **optional visual enhancements**.
@@ -253,7 +253,7 @@ They are still **optional visual enhancements**.
 If performance is inadequate:
 
 > **Disable optional visual enhancements before dismantling the
-> underlying Borscht installation.**
+> underlying WG installation.**
 
 A midrange GPU cannot reasonably be expected to run every expensive
 visual feature at maximum settings simply because the option exists.
@@ -263,7 +263,7 @@ visual feature at maximum settings simply because the option exists.
 # Optional System Optimization
 
 The following items can be worth checking, but they are **not mandatory
-Borscht requirements**.
+WG requirements**.
 
 ## 🧠 XMP / EXPO
 
@@ -303,7 +303,7 @@ truth.
 
 STALKER 2 should be installed on an **SSD**.
 
-An NVMe SSD is preferable when available, but the important distinction
+An NVME SSD is preferable when available, but the important distinction
 is avoiding a mechanical hard drive for a modern streaming-heavy
 open-world game.
 
@@ -363,7 +363,7 @@ interruptions.
 Process Lasso can be useful for advanced CPU-affinity, scheduling, and
 process-priority troubleshooting.
 
-It is **not required for Borscht**, and you should not automatically
+It is **not required for WG**, and you should not automatically
 assign STALKER 2 extreme priorities because somebody on the Internet
 said to.
 
@@ -408,14 +408,14 @@ A sensible frame-rate cap can also improve consistency.
 
 ------------------------------------------------------------------------
 
-# Things Borscht Does NOT Recommend
+# Things WG Does NOT Recommend
 
 ## ❌ Disabling Windows Security Features for FPS
 
 Some optimization guides recommend disabling Windows security
 technologies such as **Core Isolation / Memory Integrity**.
 
-Borscht does **not** recommend disabling operating-system security
+WG does **not** recommend disabling operating-system security
 features as a general performance tweak.
 
 ------------------------------------------------------------------------
@@ -445,7 +445,7 @@ That is the opposite of troubleshooting.
 
 # Recommended Troubleshooting Order
 
-If Borscht is performing poorly, work through this order before asking
+If WG is performing poorly, work through this order before asking
 for support:
 
 1.  **Reset the in-game Graphics settings.**
@@ -457,7 +457,7 @@ for support:
 6.  Enable an appropriate **upscaling** quality mode if needed.
 7.  Establish acceptable underlying performance.
 8.  Enable **Frame Generation** if supported and desired.
-9.  Add optional Borscht visual enhancements one at a time.
+9.  Add optional WG visual enhancements one at a time.
 10. Monitor FPS, frame time, GPU utilization, VRAM, CPU usage, and
     temperatures if problems remain.
 11. Only then move into advanced system-level troubleshooting.
@@ -487,5 +487,5 @@ Zone. ☢️
 
 ------------------------------------------------------------------------
 
-*This guide will continue to evolve as Borscht, S.T.A.L.K.E.R. 2,
+*This guide will continue to evolve as WG, S.T.A.L.K.E.R. 2,
 graphics drivers, and supported rendering technologies are updated.*
