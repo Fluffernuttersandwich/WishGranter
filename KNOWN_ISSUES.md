@@ -1,6 +1,6 @@
-# Borscht --- Known Issues
+# WISH GRANTER --- Known Issues
 
-This page tracks known issues in the current version of **Borscht** and
+This page tracks known issues in the current version of **WISH GRANTER (WG)** and
 any available workarounds.
 
 ------------------------------------------------------------------------
@@ -9,25 +9,27 @@ any available workarounds.
 
 ### Issue
 
-When using the **Skip Prologue** mod, the game may launch with no sound.
+When using the **Skip Prologue** mod, the game will launch with no sound.
 
 ### Workaround
 
 When you first spawn in front of the **Bubble anomalies**, where you
 first meet **Richter**:
 
-1.  Wait until you have full control of your character.
+1.  Wait until you have full control of your character. about 10 seconds
 2.  Tap the **Escape** key **three times**.
 
 This will open and close the game menu and restore the game audio.
 
+When your first load in, you might see some stutter as the game world loads for the first minute. It will pass!
+
 ------------------------------------------------------------------------
 
-## 2. OXA - Prototype --- Weapon Visual Issues
+## 2. OXA --- Weapon Visual Issues
 
 ### Issue
 
-Some of the new or reskinned weapons added by **OXA - Prototype** are
+Some of the new or reskinned weapons added by **OXA** are
 not displaying correctly.
 
 Affected weapons may appear with:
@@ -41,7 +43,7 @@ Affected weapons may appear with:
 
 There is currently **no workaround**.
 
-We are waiting for an **OXA - Prototype** update to resolve the affected
+We are waiting for an **OXA** update to resolve the affected
 weapon visuals.
 
 ------------------------------------------------------------------------
@@ -70,5 +72,17 @@ The HUD elements should display correctly after reloading.
 
 ------------------------------------------------------------------------
 
-*This document will be updated as additional Borscht issues and
+## 2. OXA ---Aiming certain weapons causes a game crash
+
+### Issue
+
+Some of the new or reskinned weapons added by **OXA** are
+causing a game crash when aimed with.
+
+For now, until it's updates, do not use Groza or Grom guns.
+There might be others...
+
+------------------------------------------------------------------------
+
+*This document will be updated as additional WG issues and
 workarounds are identified.*
