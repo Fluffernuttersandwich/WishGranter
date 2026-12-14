@@ -245,8 +245,8 @@ After removing Steam Workshop, Vortex, and manually installed mods:
 2.  Right-click **S.T.A.L.K.E.R. 2: Heart of Chornobyl**.
 3.  Select **Properties**.
 4.  Select **Installed Files**.
-5.  Select **Verify integrity of game files**.
-6.  Allow Steam to complete the verification.
+5.  Select **Verify integrity of game files**. It might/might-not download anything.
+6.  Allow Steam to complete the verification (and download if it happens).
 7.  Launch S.T.A.L.K.E.R. 2 **directly from Steam once**.
 8.  Reach the main menu.
 9.  Exit the game.
