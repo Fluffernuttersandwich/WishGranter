@@ -1,4 +1,4 @@
-# 🥣 WISH GRANTER Mod List -- Installation Guide
+# WISH GRANTER Mod List -- Installation Guide
 
 ## 📌 Overview
 
