@@ -17,6 +17,7 @@ keeping the experience recognizable as S.T.A.L.K.E.R. 2.
 ## ⚙️ System Requirements
 
 - Windows 10 / 11
+
 _I do not currently support Linux installations, but if you want to try it, then make a guide, I will post it._
 
 
