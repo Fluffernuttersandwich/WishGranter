@@ -35,7 +35,7 @@ Some of the optional mods (like the ReShades) and A-Life mods may be more demand
     download archives
 
 
-WG is an 8GB download, and unzipped is another 8GB. 
+WG is an 10GB download, and unzipped is another 10GB, so about 20GB total storage required for the pack. 
 
 
 ## 🛠️ Required Software
@@ -64,8 +64,9 @@ The game must be installed and updated before installing the mod list.
 Currently we only officially support **Steam** installations. I do not have Stalker2 from other retailers to test. 
 
 Please see the unofficial "Non-Steam_Workaround.md" on the GitHub for how to use this Mod List with Stalker2 from other retailers.
+https://github.com/Fluffernuttersandwich/WishGranter/blob/main/Non-Steam_Workaround.md
 
-If you want to donate a copy from a different Platform like GOG, or help me figure it out, I'd be grateful.
+If you want to donate a copy from a different Platform like GOG, or help me figure it out for the Wabbajack installer, I'd be grateful.
 It would require a Pull Request from Wabbajack's GitHub to work like how I set up this one for Steam:
 https://github.com/wabbajack-tools/wabbajack/pull/2963
 
