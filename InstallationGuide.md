@@ -224,7 +224,7 @@ Press **Win + R**, paste the following path, and press **Enter**:
 ``` text
 %LOCALAPPDATA%\Stalker2\Saved\Config\Windows
 ```
-
+It will open up:
 ``` text
 C:\Users\YourUserName\AppData\Local\Stalker2\Saved\Config\Windows
 ```
