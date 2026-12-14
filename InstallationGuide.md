@@ -359,13 +359,13 @@ Your Wabbajack folder, WG installation folder, and vanilla S.T.A.L.K.E.R. 2 inst
 
 # ⬇️ Step 8 -- Install WG
 
-### WG is available in the Wabbajack application's Gallery.
+### WishGranter is available in the Wabbajack application's Gallery.
 
 1.  Open the **Wabbajack** application by running wabbajack.exe.
 2.  Browse Modlists.
 3.  Games Dropdown: Stalker2
-4.  Download and Install WG.
-5.  Select and/or create the Installation folder for WG.
+4.  Click into WishGranter, then hit the Download and Install WishGranter button.
+5.  Select and/or create the Installation folder for WishGranter.
 
 Choose the folder you created in Step 7, like the Examples below:
 
@@ -398,11 +398,6 @@ E:\WishGranter\downloads
 
 Click **Install** and allow Wabbajack to complete.
 
-
-<img width="2156" height="968" alt="Install_Guide_2" src="https://github.com/user-attachments/assets/efc4ceef-f8b4-45f5-a6f8-7e1110e1a562" />
-<img width="1892" height="928" alt="Install_Guide_3" src="https://github.com/user-attachments/assets/c278a5ec-9e88-49c4-9dc2-f97f21493a39" />
-<img width="2609" height="1236" alt="Install_Guide_4" src="https://github.com/user-attachments/assets/0a4916cd-9a4e-482e-8b82-3dc2eeeac016" />
-<img width="1886" height="1054" alt="Install_Guide_7" src="https://github.com/user-attachments/assets/4932f799-448e-4ec3-8560-d41de2f1a831" />
 
 
 ------------------------------------------------------------------------
@@ -440,8 +435,8 @@ Wabbajack will reuse files that were already downloaded successfully.
 
 
 If a required archive has been removed or replaced by a mod author,
-WG itself may need an update before Wabbajack can complete the
-installation. Let us know in the Discord!
+WG itself may need an update before Wabbajack can complete the installation. 
+Let us know in the Discord if you see any repeated failures to download something.
 
 
 ## ❌ Game File Source Missing
@@ -507,20 +502,27 @@ create a convenient shortcut.
 WG is designed to be modular, and MO2 profiles make experimentation
 much safer.
 
-### **WG**
+### **Choose one of the main Profiles**
 
-This is the official configuration shipped with the list. Keep this
-profile available as your clean reference configuration.
+These are the official configuration shipped with the list. Keep the
+profile you chose available as your clean reference configuration.
 
 ## 🛠️ Create a Personal Profile
 
 In MO2:
 
 ``` text
-Profile Dropdown → Manage
+Profile dropdown → Manage
 ```
 
-Copy the supplied **WG** profile and rename it as you like.
+Copy the supplied Profile you want to use and rename it as you like.
+
+
+<img width="1557" height="726" alt="image" src="https://github.com/user-attachments/assets/f5ad8dca-2426-4c09-9d1c-edec75574901" />
+
+
+<img width="1983" height="1054" alt="image" src="https://github.com/user-attachments/assets/6269ff40-3a2e-4cbd-85d8-a712899ecf1d" />
+
 
 Examples:
 
@@ -535,14 +537,14 @@ mods while preserving the official WG configuration Profiles.
 
 ------------------------------------------------------------------------
 
-# ⚙️ Understanding the WG Mod List
+# ⚙️ Understanding the WishGranter Mod List
 
 WG is intended to be more modular than a traditional locked-down
 overhaul.
 
 Pay attention to:
 
--   MO2 separators/categories
+-   MO2 Separators
 -   Mod names
 -   The **Notes** column
 -   Highlighted Notes contain very important information!
@@ -570,7 +572,7 @@ However, some mods:
 -   Require other mods
 -   Conflict with alternatives
 -   Replace the same S.T.A.L.K.E.R. 2 assets
--   Are intended as mutually exclusive variants
+-   Are intended as mutually exclusive variants for specific Profiles
 -   May not be safe to add/remove from an existing save
 -   Require a New Save
 
@@ -702,17 +704,19 @@ those changes are **not** automatically removed by deleting WG.
 
 WG is built around a simple idea:
 
-> **Keep the vanilla game clean. Let MO2 manage the mods in its virtual file system.**
+> **Keep the vanilla game directory clean. Let MO2 manage the mods in its virtual file system.**
 
 For the smoothest experience:
 
 -   Keep Steam Workshop mods unsubscribed
 -   Keep Vortex away from the WG setup
 -   Keep manually installed mods out of the vanilla `~mods` folder
+-   Never use an Engine.ini!
 -   Launch through WG's MO2
 -   Use copied MO2 profiles when experimenting
 -   Read mod Notes before changing unfamiliar options
 -   Let WG updates handle tested mod-version changes
+-   Be patient when launching and exiting from the game.
 
 Welcome to the Zone.
 
