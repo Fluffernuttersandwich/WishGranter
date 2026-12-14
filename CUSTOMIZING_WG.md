@@ -1,27 +1,27 @@
-# 🥣 Borscht – Saving Profiles, Sharing Setups, and Adding Your Own Mods
+# 🥣 WISH GRANTER – Saving Profiles, Sharing Setups, and Adding Your Own Mods
 
-Borscht is designed to be highly modular. Mod Organizer 2 (MO2) makes it easy to:
+WISH GRANTER (WG) is designed to be highly modular. Mod Organizer 2 (MO2) makes it easy to:
 
-- Enable or disable optional Borscht mods
+- Enable or disable optional WG mods
 - Save your personal setup in a separate Profile
-- Preserve your enabled/disabled choices across Borscht updates
-- Share your exact toggled setup with another Borscht user
+- Preserve your enabled/disabled choices across WG updates
+- Share your exact toggled setup with another WG user
 - Add your own compatible S.T.A.L.K.E.R. 2 mods without touching the vanilla game directory
 
 This guide covers all of that in one place.
 
 ---
 
-# Part 1 – Save Your Enabled & Disabled Mods for Future Borscht Updates
+# Part 1 – Save Your Enabled & Disabled Mods for Future WG Updates
 
-When updating Borscht, the official/default MO2 Profile may be replaced or refreshed by the list.
+When updating WG, the official/default MO2 Profiles may be replaced or refreshed by the list.
 
 If you have:
 
 - Enabled optional mods
 - Disabled mods you do not want
 - Changed variants
-- Customized your personal Borscht setup
+- Customized your personal WG setup
 
 ...create your own copied Profile before updating.
 
@@ -33,18 +33,18 @@ This only takes about a minute and can save you from having to redo your mod tog
 
 MO2 stores your enabled and disabled mod selections inside your Profile.
 
-Borscht's official Profile is intended to remain the known-good configuration used for testing and troubleshooting.
+WG's official Profile is intended to remain the known-good configuration used for testing and troubleshooting.
 
 Your personal configuration should live in a separate Profile.
 
 For example:
 
 ```text
-Borscht
-[NoDelete] My Borscht
+Clikrad's Roadside Cinema
+[NoDelete]CoolGuy87's version of Roadside Cinema
 ```
 
-The original **Borscht** Profile remains available as your clean reference.
+The original **Roadside Cinema** Profile remains available as your clean reference.
 
 Your `[NoDelete]` Profile becomes your personal configuration.
 
@@ -65,24 +65,18 @@ Open it and select:
 
 ---
 
-## Step 2 – Copy the Borscht Profile
+## Step 2 – Copy the WG Profile
 
 Inside the Profile Manager:
 
-1. Select the **Borscht** Profile.
+1. Select the WG you want to copy, like the **Roadside Cinema** Profile.
 2. Click **Copy**.
 3. Give the new Profile a recognizable name.
 
 Example:
 
 ```text
-[NoDelete] My Borscht
-```
-
-or:
-
-```text
-[NoDelete] CoolGuy84
+[NoDelete]CoolGuy87's version of Roadside Cinema
 ```
 
 ---
@@ -100,15 +94,15 @@ at the beginning of your custom Profile name.
 Example:
 
 ```text
-[NoDelete] My Borscht
+[NoDelete]CoolGuy87's version of Roadside Cinema
 ```
 
 This makes your personal Profile clearly identifiable and helps distinguish it from Profiles supplied by the official list.
 
 > [!IMPORTANT]
-> Do **not** overwrite the official `Borscht` Profile.
+> Do **not** overwrite any of the official `WG` Profiles.
 >
-> Keep it available as a clean troubleshooting reference.
+> Keep them available as a clean troubleshooting references.
 
 ---
 
@@ -117,20 +111,20 @@ This makes your personal Profile clearly identifiable and helps distinguish it f
 You now have:
 
 ```text
-Borscht
-[NoDelete] My Borscht
+Clikrad's Roadside Cinema
+[NoDelete]CoolGuy87's version of Roadside Cinema
 ```
 
 Use:
 
-- **Borscht** when testing the official list
-- **[NoDelete] My Borscht** for your personal mod configuration
+- **Official Profiles** when testing the official list
+- **[NoDelete]NameOfYourProfile ** for your personal mod configuration
 
 ---
 
-# After Future Borscht Updates
+# After Future WG Updates
 
-If new mods are added to Borscht in a future revision, they may appear at the **bottom of the MO2 left pane** when using an older custom Profile.
+If new mods are added to WG in a future revision, they may appear at the **bottom of the MO2 left pane** when using an older custom Profile.
 
 This is normal.
 
@@ -138,39 +132,39 @@ After updating:
 
 1. Select your `[NoDelete]` Profile.
 2. Scroll to the bottom of the MO2 left pane.
-3. Look for newly added Borscht mods.
+3. Look for newly added WG mods.
 4. Drag them into the appropriate Separator/category if needed.
 5. Enable or disable them according to your preference.
 6. Read their MO2 Notes before changing unfamiliar options.
 
 > [!TIP]
-> Before making changes after a major Borscht update, briefly select the official **Borscht** Profile first. This lets you see how the new revision is intended to be configured.
+> Before making changes after a major WG update, briefly select one of the official **WG** Profiles first. This lets you see how the new revision is intended to be configured.
 
 ---
 
-# Part 2 – Share & Import Borscht MO2 Profiles
+# Part 2 – Share & Import WG MO2 Profiles
 
-Want to share your exact **enabled/disabled Borscht setup** with another user?
+Want to share your exact **enabled/disabled WG setup** with another user?
 
 This can be useful for:
 
 - Friends who want the same setup
 - Streamers sharing their configuration
-- Players comparing different Borscht builds
-- Multiplayer groups if the relevant mods require matching setups
+- Players comparing different WG builds
+- (someday in the future) Multiplayer groups if the relevant mods require matching setups
 - Troubleshooting a known configuration
 
 ---
 
 ## ⚠️ Before Sharing a Profile
 
-Both users should be running the **same Borscht revision**.
+Both users should be running the **same WG revision**.
 
 For example:
 
 ```text
-Exporter: Borscht 1.2.4
-Importer: Borscht 1.2.4
+Exporter: WG 2.1.0.6
+Importer: WG 2.1.0.6
 ```
 
 This process does **not** install or download mods.
@@ -183,7 +177,7 @@ It only tells MO2 which already-installed mods should be enabled or disabled.
 
 1. Select the MO2 Profile you want to share.
 2. Confirm your desired mods are enabled and disabled.
-3. Open the Borscht installation folder.
+3. Open the WG installation folder.
 4. Open:
 
 ```text
@@ -197,7 +191,7 @@ modlist.txt
 ```
 
 6. Copy `modlist.txt`.
-7. Send that file to the other Borscht user.
+7. Send that file to the other WG user.
 
 That's it.
 
@@ -205,12 +199,12 @@ That's it.
 
 ## 📥 IMPORTER – Using a Shared Profile
 
-1. Confirm you are using the **same Borscht revision** as the Exporter.
+1. Confirm you are using the **same WG revision** as the Exporter.
 2. Open MO2.
 3. Create a **new Profile**.
 4. Give it a recognizable name.
 5. Close MO2.
-6. Open the Borscht installation folder.
+6. Open the WG installation folder.
 7. Navigate to:
 
 ```text
@@ -230,26 +224,28 @@ with the shared file.
 MO2 should now display the same enabled/disabled mod configuration as the Exporter's Profile.
 
 > [!IMPORTANT]
-> Never replace the `modlist.txt` inside the official **Borscht** Profile.
+> Never replace the `modlist.txt` inside the official **WG** Profiles folder.
 >
 > Always import another user's setup into a **new Profile**.
 
 ---
 
-# Part 3 – Adding Your Own Mods to Borscht
+# Part 3 – Adding Your Own Mods to WG
 
-Advanced users are welcome to add their own compatible S.T.A.L.K.E.R. 2 mods.
+Advanced users are welcome to add their own compatible S.T.A.L.K.E.R. 2 mods. But Remember Rule 11 applies.
+
+### *Rule 11*: if you modify a pre-built mod list in any way, you void official support from the list's authors.
 
 However:
 
 > [!WARNING]
-> **Support is provided against the official Borscht configuration.**
+> **Support is provided against the official WG Profile configurations.**
 >
-> If you encounter a problem after adding your own mods, you may be asked to reproduce the issue using the official/default **Borscht** Profile before troubleshooting continues.
+> If you encounter a problem after adding your own mods, you may be asked to reproduce the issue using the official/default **WG** Profile before troubleshooting continues.
 
 ---
 
-## Rule #1 – Keep the Vanilla Game Clean
+## Keep the Vanilla Game Clean
 
 Do **not** manually install your personal mods into:
 
@@ -257,9 +253,9 @@ Do **not** manually install your personal mods into:
 Stalker2\Content\Paks\~mods\
 ```
 
-Do **not** use Vortex or Steam Workshop to add extra mods alongside Borscht unless specifically instructed.
+Do **not** use Vortex or Steam Workshop to add extra mods alongside WG unless specifically instructed.
 
-Keep your personal additions inside the **Borscht MO2 installation** so MO2 can see and manage them.
+Keep your personal additions inside the **WG MO2 installation** so MO2 can see and manage them.
 
 ---
 
@@ -268,10 +264,10 @@ Keep your personal additions inside the **Borscht MO2 installation** so MO2 can 
 Before adding mods, select or create a personal Profile such as:
 
 ```text
-[NoDelete] My Borscht
+[NoDelete]CoolGuy87's version of Roadside Cinema
 ```
 
-Do not use the official **Borscht** Profile as your experimental sandbox.
+Do not use the official **WG** Profiles as your experimental sandbox.
 
 ---
 
@@ -283,21 +279,21 @@ You can either:
 
 If Nexus integration is configured:
 
-1. Open the mod's Nexus Mods page.
+1. Open the mod's NexusMods page.
 2. Select **Mod Manager Download** when supported.
-3. Allow the download to open in Borscht's MO2.
+3. Allow the download to open in WG's MO2.
 4. Install the archive from the **Downloads** tab.
 
 ### Option B – Manual Download
 
 1. Download the mod archive manually from Nexus Mods.
-2. Open Borscht's MO2.
-3. Drag the downloaded archive into the **Downloads** pane.
+2. Open WG's MO2.
+3. Drag the downloaded archive into the **Downloads** pane on the right.
 
 Or place the archive into:
 
 ```text
-Borscht\downloads\
+WISH GRANTER\downloads\
 ```
 
 Then install it through MO2.
@@ -310,7 +306,7 @@ S.T.A.L.K.E.R. 2 mods are not all packaged consistently.
 
 Some archives will install correctly immediately.
 
-Others may show in *italics* or display an invalid-content warning because the archive contains extra wrapper folders.
+Others may show in *italics* (in MO2) or display an invalid-content warning because the archive contains extra wrapper folders.
 
 Do **not** blindly move files around until you understand what type of mod you are looking at.
 
@@ -326,7 +322,7 @@ ExampleMod.ucas
 ExampleMod.utoc
 ```
 
-the typical Borscht/MO2 structure is:
+the typical WG/MO2 structure is:
 
 ```text
 Your Mod Name\
@@ -474,7 +470,7 @@ If a mod specifically instructs you to use:
 Content\Paks\LogicMods\
 ```
 
-or another special path, do not convert it into a normal `~mods` mod just because most Borscht mods use `~mods`.
+or another special path, do not convert it into a normal `~mods` mod just because most WG mods use `~mods`.
 
 Follow the mod's intended structure.
 
@@ -488,7 +484,7 @@ After correcting a mod's structure:
 
 1. Return to MO2.
 2. Refresh the mod list if needed.
-3. Confirm the mod no longer appears invalid.
+3. Confirm the mod no longer appears invalid (in italics).
 4. Enable it in your personal Profile.
 
 For normal PAK mods, check the **PAK Files** tab if appropriate and confirm the mod appears there.
@@ -499,7 +495,7 @@ For normal PAK mods, check the **PAK Files** tab if appropriate and confirm the 
 
 S.T.A.L.K.E.R. 2 PAK conflicts are not always obvious from MO2's normal left-pane conflict indicators.
 
-Borscht uses the **PAK Files** tab to manage relevant PAK priority.
+WG uses the **PAK Files** tab to manage relevant PAK priority.
 
 If a mod author says:
 
@@ -522,7 +518,7 @@ Give personal mods a clear naming convention.
 Recommended:
 
 ```text
-[NoDelete] Your Mod Name
+[NoDelete] Your Off-List Mod's Name
 ```
 
 Examples:
@@ -530,10 +526,10 @@ Examples:
 ```text
 [NoDelete] My Flashlight Tweaks
 [NoDelete] Extra Weapon Pack
-[NoDelete] Personal Weather Mod
+[NoDelete] Personal ReShade Mod
 ```
 
-This makes it immediately obvious which mods are yours and which belong to the official Borscht list.
+This makes it immediately obvious which mods are yours and which belong to the official WG list.
 
 Keep them inside an appropriate custom separator if desired:
 
@@ -546,7 +542,7 @@ Keep them inside an appropriate custom separator if desired:
 > [!IMPORTANT]
 > A naming convention does not magically make every file immune to every possible Wabbajack update behavior.
 >
-> Keep backups of anything you created or manually modified and review your personal additions after major Borscht updates.
+> Keep backups of anything you created or manually modified and review your personal additions after major WG updates.
 
 ---
 
@@ -554,8 +550,8 @@ Keep them inside an appropriate custom separator if desired:
 
 After adding a new mod:
 
-1. Launch Borscht through MO2.
-2. Use a test save when possible.
+1. Launch your WG Profile through MO2.
+2. Use a new test save when possible.
 3. Confirm the game reaches the main menu.
 4. Load into the Zone.
 5. Test the feature you added.
@@ -579,32 +575,32 @@ A new mod release may:
 - Add dependencies
 - Remove dependencies
 - Change load-order requirements
-- Become incompatible with Borscht
+- Become incompatible with WG
 
 Read the mod's changelog and installation instructions first.
 
-For mods already included in Borscht, it is generally safer to wait for the **Borscht update** to provide the tested version.
+For mods already included in WG, it is generally safer to wait for the **WG update** to provide the tested version.
 
 ---
 
 # Quick Reference
 
-## Save Your Personal Borscht Profile
+## Save Your Personal WG Profile
 
 ```text
 Profile Dropdown
 → Manage
-→ Copy Borscht
-→ Rename to [NoDelete] My Borscht
+→ Copy WG
+→ Rename to [NoDelete]CoolGuy87's version of Roadside Cinema
 ```
 
 ## Share Your Enabled/Disabled Setup
 
 ```text
-Borscht\profiles\Your Profile\modlist.txt
+WG\profiles\Your Profile\modlist.txt
 ```
 
-Share that file with another user running the **same Borscht revision**.
+Share that file with another user running the **same WG revision**.
 
 ## Add a Typical PAK Mod
 
@@ -628,16 +624,12 @@ Your Mod\
 
 # 🥣 Final Recommendation
 
-The safest way to customize Borscht is:
+The safest way to customize WG is:
 
-1. Keep the official **Borscht** Profile untouched.
-2. Create **[NoDelete] My Borscht**.
+1. Keep the official **WG** Profiles untouched.
+2. Create **[NoDelete]CoolGuy87's version of Roadside Cinema**.
 3. Add personal mods only through MO2.
 4. Keep the vanilla game directory clean.
 5. Change only a few things at a time.
 6. Test your changes.
-7. If something breaks, switch back to the official **Borscht** Profile and compare.
-
-Borscht provides the ingredients.
-
-**What you add to the bowl is up to you.**
+7. If something breaks, switch back to the official **WG** Profile and compare.
