@@ -408,9 +408,10 @@ Click **Install** and allow Wabbajack to complete.
 -   Nexus downloads require you to manually click through each download page one at a time.
 -   Expect considerably more clicking and much slower download speeds.
 -   This will take you hours to click through.
+-   This is painful, which is why we recommend paying for Premium.
 
 
-Download and Installation speed and effort depends on your account type, connection, storage speed, and hardware.
+Download and Installation speed depends on your account type, network speed, and hardware.
 
 ------------------------------------------------------------------------
 
