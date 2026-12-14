@@ -213,7 +213,7 @@ WG's PAK files into the vanilla `~mods` directory.
 > [!CAUTION]
 > Do **not** add any mod to this mod list that requires you to manually add/configure an Engine.ini file!
 
-Press **Win + R**, paste the following path, and press **Enter**:
+Press **Win + R**, this will open the Run box, then paste the following into it, and press **Enter**:
 
 ``` text
 %LOCALAPPDATA%\Stalker2\Saved\Config\Windows
