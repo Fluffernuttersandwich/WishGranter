@@ -19,9 +19,10 @@
 
 What makes this Mod List different from others, is that it contains multiple Mod Lists in one through the ModOrganizer2 Profile system:
 
-- **CLIKRAD's Roadside Cinema**: This Profile focuses on Atmosphere, Immersion, Visual Distinction, and a Hardcore Difficulty.
+- **CLIKRAD's Roadside Cinema**: This Profile has a Minimalist approach to mods. It focuses on Atmosphere, Immersion, Visual Distinction, and a Hardcore Difficulty.
+- **ON1T's Cinematic & Immersive**: It's similar to CLIKRAD's Profile, but uses more mods to vary your experience in the zone.
 - **Fin's Wish**: This Profile is a deluxe, feature-rich, moderately challenging, but fun way to play.
-- **Borscht**: The Vanilla+ Profile is for a more relaxed experience to enjoy the story.
+- **Borscht**: The Vanilla+ Profile is for a more relaxed experience to enjoy the story. For Newcomers and Casuals.
 
 The list brings together gameplay improvements, visual enhancements, quality-of-life changes, new equipment, immersion mods, fixes, rebalances, and larger overhauls into a single organized installation.
 
@@ -31,7 +32,7 @@ Rather than manually downloading, extracting, restructuring, installing, and mai
 
 ## Distinctive Features
 
-One Mod List with multiple Profiles. So it's like three mod lists in one!
+One Mod List with multiple Profiles. So it's like four mod lists in one!
 
 ### 🧰 Organized Through Mod Organizer 2
 
