@@ -6,6 +6,7 @@
 ## Useful Links for WISH GRANTER:
 
 - [**Installation Guide**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/InstallationGuide.md)
+- [**Which_Profile_Should_I_Choose**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/Which_Profile_Should_I_Choose.md)
 - [**Known Issues**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/KNOWN_ISSUES.md)
 - [**Troubleshooting**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/TROUBLESHOOTING.md)
 - [**Non-Steam copy of Stalker2 Workaround for WG**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/Non-Steam_Workaround.md)
