@@ -52,6 +52,9 @@ You would copy Clikrad's Roadside Cinema, rename it, and put [NoDelete] in front
 [NoDelete]CoolGuy87's version of Roadside Cinema
 ```
 
+<img width="3840" height="1116" alt="image" src="https://github.com/user-attachments/assets/591a5359-99ec-42fb-946b-54c5d8499999" />
+
+
 The original **Roadside Cinema** Profile remains available as your clean reference.
 
 Your `[NoDelete]CoolGuy87's version of Roadside Cinema` Profile becomes your personal configuration.
