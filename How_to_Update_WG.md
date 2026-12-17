@@ -36,6 +36,14 @@ next adventure.
 
 ## 🛑 BEFORE YOU UPDATE
 
+If you made any changes, additions, or toggles in MO2, save a copy of your own modified MO2 Profile, putting [NoDelete] in front of the Profile name.
+
+- [**Customizing WG**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/CUSTOMIZING_WG.md)
+
+
+<img width="3840" height="1116" alt="image" src="https://github.com/user-attachments/assets/aaed6727-2db9-404e-b9ba-b6eb60fb165a" />
+
+
 Strongly consider:
 
 • Finishing your current playthrough on your current WG revision.\
