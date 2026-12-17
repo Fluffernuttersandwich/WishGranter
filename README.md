@@ -1,6 +1,7 @@
 # WISH GRANTER
 
-<img width="2288" height="1287" alt="Banner1" src="https://github.com/user-attachments/assets/6e418e46-e349-488e-ad1e-eb5d4e68aa0d" />
+<img width="2560" height="1440" alt="WG1" src="https://github.com/user-attachments/assets/d4dd400a-b2fe-40c3-b8e0-35a7825d2af0" />
+
 
 ## Useful Links for WISH GRANTER:
 
