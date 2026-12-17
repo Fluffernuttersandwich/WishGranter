@@ -62,7 +62,7 @@ Minimalist does not mean easy. This profile is intended for players who want the
 
 On1t's profile places cinematic presentation and immersion at the center of the experience. It is intended for players who want to feel like they are inhabiting the Zone rather than simply progressing through a game.
 
-Like Roadside Cinema, it targets players who appreciate a challenging experience. Its defining emphasis is the overall cinematic and immersive character of the journey.
+Like Roadside Cinema, it targets players who appreciate a challenging experience. Its defining emphasis is the overall cinematic and immersive character of the journey. The major differences between ON1T's Profile and CLIKRAD's Profile is that ON1T's uses way more mods that make for a different experience in the zone. Both focus on atmosphere, immersion, and extreme challenge with the Stalker Unlimited mod. 
 
 **Choose On1t's Cinematic & Immersive ZONE if you:**
 
