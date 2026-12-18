@@ -10,7 +10,7 @@ Rather than offering one definitive way to experience the Zone, Wish Granter all
 
 | Profile | Gameplay Philosophy | Recommended Difficulty | Best For |
 | :--- | :--- | :--- | :--- |
-| **Borscht** | Relaxed Vanilla+ | Your preference | Newcomers, returning players and casual exploration |
+| **Borscht** | Relaxed Vanilla+ | Stalker | Newcomers, returning players and casual exploration |
 | **Fin's Wish** | Feature-rich, fun-first gameplay | Stalker, Veteran or Master | Players seeking more gameplay variety and engaging challenges |
 | **CLIKRAD's Roadside Cinema** | Minimalist, atmospheric and hardcore | Master+ | Experienced players seeking a demanding, cinematic survival experience |
 | **On1t's Cinematic & Immersive ZONE** | Cinematic immersion and challenging gameplay | Master+ | Players who prioritize atmosphere, immersion and the feeling of inhabiting the Zone |
