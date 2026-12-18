@@ -17,8 +17,10 @@ keeping the experience recognizable as S.T.A.L.K.E.R. 2.
 ## ⚙️ System Requirements
 
 - Windows 10 / 11
-
-_I do not currently support Linux installations, but if you want to try it, then make a guide, I will post it._
+- Linux support is unofficial, but Community Members have managed it and provided us with a guide.
+  
+[**Linux_InstallationGuide**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/Linux_InstallationGuide.md)  
+_I do not officially support Linux installations, because I don't use it and can't/won't help you with it._
 
 
 If you can comfortably run vanilla **S.T.A.L.K.E.R. 2**, you should have
