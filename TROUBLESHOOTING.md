@@ -42,10 +42,11 @@ Mod list authors spend hundreds of hours patching, resolving conflicts, and test
 **What Counts as "Rule 11"**
 
 You trigger Rule 11—and are on your own for troubleshooting—if you do any of the following after installing a list:
-• Adding new mods (even seemingly harmless texture or UI tweaks).
-• Removing or disabling included mods.
-• Updating individual mods inside the list manually instead of waiting for an official list update.
-• Changing the load order or altering custom patches.
+
+- Adding new mods (even seemingly harmless texture or UI tweaks).
+- Removing or disabling included mods.
+- Updating individual mods inside the list manually instead of waiting for an official list update.
+- Changing the load order or altering custom patches.
 
 **Common Community Usage**
 
