@@ -606,3 +606,6 @@ For the smoothest experience:
 Welcome to the Zone.
 
 **Enjoy your experience with WISH GRANTER.**
+
+
+<img width="1536" height="1024" alt="Virgin_Vortex_vs_Chad_MO2" src="https://github.com/user-attachments/assets/32235f59-b5d1-488c-95a4-4e68aff8fc74" />
