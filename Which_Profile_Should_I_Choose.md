@@ -28,6 +28,8 @@ The emphasis is on accessibility, exploration and a more relaxed journey through
 - Want to explore the Zone and enjoy its story without deliberately seeking hardcore difficulty.
 - Are unsure which profile to start with and prefer a familiar experience.
 
+**Recommended difficulty:** Stalker, or whatever you feel comfortable with.
+
 ## Fin's Wish — Feature Rich, Fun First
 
 Fin's Wish prioritizes gameplay variety, interesting features and fun. It is intended for players who want to discover more possibilities within the Zone while retaining a meaningful challenge.
