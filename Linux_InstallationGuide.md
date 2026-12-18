@@ -42,6 +42,14 @@ Jackify provides a Linux-based workflow for installing Wabbajack mod lists.
 
 If the release provides a `SHA256SUMS` file, you can verify the download using the instructions provided by Jackify.
 
+
+<img width="940" height="385" alt="image" src="https://github.com/user-attachments/assets/f1e723bf-bbb3-4a78-aac6-c34c123a7bf3" />
+
+
+After Launching it, should be looking somewhat like this: 
+
+<img width="941" height="547" alt="image" src="https://github.com/user-attachments/assets/2af68332-8057-4b31-a9a6-7c09d6a5d2f2" />
+
 ## Step 2 — Configure Jackify
 
 1. Obtain the current `WishGranter.wabbajack` file using the distribution information in the [main installation guide](InstallationGuide.md). The guide itself is not the mod list archive.
@@ -54,6 +62,9 @@ If the release provides a `SHA256SUMS` file, you can verify the download using t
    - **Use Wabbajack Linux Beta**
 
 Save your selections. Before starting installation, complete the game preparation below.
+
+<img width="297" height="92" alt="image" src="https://github.com/user-attachments/assets/b08c8c2c-2e49-47db-ab2a-4addbdfa8e39" />
+
 
 ## Step 3 — Prepare the game installation
 
@@ -105,6 +116,13 @@ The contributor used a manually created Steam library manifest to help Jackify d
 
 For additional context, see the [unofficial non-Steam workaround](Non-Steam_Workaround.md). If Jackify cannot identify or validate your game files, do not bypass its validation checks.
 
+
+<img width="313" height="308" alt="image" src="https://github.com/user-attachments/assets/57af545d-3bf1-4aeb-9dde-6224e4982273" />
+<img width="940" height="685" alt="image" src="https://github.com/user-attachments/assets/4ce96f08-e3ab-4b54-a6a5-d84253140b29" />
+<img width="940" height="740" alt="image" src="https://github.com/user-attachments/assets/17da4a1a-d85f-438e-b915-32eea1b11c44" />
+<img width="940" height="360" alt="image" src="https://github.com/user-attachments/assets/5474599b-3b5a-44ba-8fda-8702d0fb078a" />
+
+
 ## Step 4 — Install Wish Granter
 
 1. Return to Jackify and confirm your mod list, installation path, and download path.
@@ -115,6 +133,8 @@ For additional context, see the [unofficial non-Steam workaround](Non-Steam_Work
 The contributor received a completion message stating that automatic post-install configuration was skipped because S.T.A.L.K.E.R. 2 was an unsupported game type. If you receive this message after a successful installation, continue with the manual launch configuration below.
 
 If downloads fail, retry using the same directories so completed archives can be reused. If game files fail validation, check your game version and installation before proceeding.
+
+<img width="940" height="242" alt="image" src="https://github.com/user-attachments/assets/fffb8461-edd7-418b-a7e0-1bf27f798a60" />
 
 ---
 
@@ -129,6 +149,11 @@ Choose **one** of the following launch methods. You do not need to configure bot
 1. Open your Wish Granter installation folder and locate `ModOrganizer.exe`.
 2. Right-click it and select **Open With → PortProton**, or open it using PortProton's application interface.
 3. Configure the launcher using the following settings from the contributor's screenshots:
+
+<img width="325" height="297" alt="image" src="https://github.com/user-attachments/assets/28a28b80-b9e0-4fb0-8d2d-e80d03e8a5b0" />
+
+<img width="940" height="735" alt="image" src="https://github.com/user-attachments/assets/3cb4d0af-65f8-4e15-9122-2466e79426fd" />
+
 
 | Setting | Reported configuration |
 | --- | --- |
@@ -199,7 +224,42 @@ The contributor reported success with this shorter component list. The exact .NE
 
 ---
 
+<img width="940" height="735" alt="image" src="https://github.com/user-attachments/assets/65d631af-6363-4342-9106-31e48f162c56" />
+
+<img width="940" height="385" alt="image" src="https://github.com/user-attachments/assets/c5632e22-d4b5-48e9-af95-af4bb0c3120f" />
+
+<img width="940" height="438" alt="image" src="https://github.com/user-attachments/assets/3b1a4b01-1e70-4a66-a450-0dbfa001d05d" />
+
+<img width="839" height="392" alt="image" src="https://github.com/user-attachments/assets/6d50e8dd-456e-4659-8ded-b5df36f4e988" />
+
+<img width="940" height="410" alt="image" src="https://github.com/user-attachments/assets/290de105-6a2d-41a1-9b6f-83cb0b229900" />
+
+<img width="941" height="529" alt="image" src="https://github.com/user-attachments/assets/19279889-744f-4f0f-8280-5d9284996231" />
+
+<img width="940" height="1000" alt="image" src="https://github.com/user-attachments/assets/6bf09b6e-da10-4699-867c-c2c52e356c80" />
+
+<img width="940" height="994" alt="image" src="https://github.com/user-attachments/assets/e328b6a1-29f8-4b61-9df1-4f050bf6f4e4" />
+
+<img width="940" height="488" alt="image" src="https://github.com/user-attachments/assets/73065979-ebf8-4f8c-a632-307788881c4c" />
+
+<img width="940" height="410" alt="image" src="https://github.com/user-attachments/assets/ac428d65-bd6d-4c56-99c6-e72b5ce9f974" />
+
+<img width="940" height="398" alt="image" src="https://github.com/user-attachments/assets/e20a9360-c436-46df-8b8a-8febaf8bbc84" />
+
+<img width="902" height="763" alt="image" src="https://github.com/user-attachments/assets/8f78de9f-1af8-4405-a9d5-17b719d620b6" />
+
+<img width="902" height="763" alt="image" src="https://github.com/user-attachments/assets/4c8b0747-881a-4645-b23c-4497474eb751" />
+
+<img width="556" height="306" alt="image" src="https://github.com/user-attachments/assets/138ff092-784c-4bcd-88d9-a9a61c411d88" />
+
+<img width="940" height="346" alt="image" src="https://github.com/user-attachments/assets/c61cf1bc-1899-4212-ae46-195f5bf73ac7" />
+
+<img width="563" height="256" alt="image" src="https://github.com/user-attachments/assets/72031fa7-cf42-4e56-a476-b9197aa8cd42" />
+
 ## Step 6 — Choose a profile and launch the game
+
+<img width="940" height="696" alt="image" src="https://github.com/user-attachments/assets/ee79e7f4-6eef-4233-a227-88003bd94854" />
+
 
 Once Mod Organizer 2 opens:
 
