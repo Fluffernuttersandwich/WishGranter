@@ -37,7 +37,7 @@ a reasonable starting point for WG.
 
 Some of the optional mods like ReShades, Flora, and A-Life mods may be more demanding than the vanilla game. These can optionally be toggled On/Off.
 
-WG is an 10GB download, and unzipped is another 10GB, so about **20GB total storage required for the pack**. 
+WG is roughly a 20GB download, and unzipped is another 20GB, so about **40GB total storage required for the pack**. 
 
 
 ## 🛠️ Required Software
