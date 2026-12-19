@@ -35,7 +35,7 @@ a reasonable starting point for WG.
 <img width="2748" height="1426" alt="image" src="https://github.com/user-attachments/assets/80ebe4eb-20aa-4722-8a27-e96aebd137b3" />
 
 
-Some of the optional mods like ReShades, Flora, and A-Life mods may be more demanding than the vanilla game. These can optionally be toggled On/Off.
+Some of the optional mods like Ultra+ (U+) presets, ReShades, Flora, and A-Life mods may be more demanding than the vanilla game. These can optionally be toggled On/Off.
 
 WG is roughly a 20GB download, and unzipped is another 20GB, so about **40GB total storage required for the pack**. 
 
@@ -47,9 +47,9 @@ Before installing WG, please make sure you have the following installed:
 
 ### ✅ Microsoft Visual C++ Redistributable (x64) and .NET
 
-Many Windows games, modding tools, and native plugins require the Microsoft Visual C++ runtime libraries.
+Many Windows games, modding tools, and native plugins require the Microsoft Visual C++ runtime libraries and .NET.
 
-If you already have it installed, you can skip this step.
+You may already have these. If you already have these installed, you can skip this step.
 
 **Download:**
 
