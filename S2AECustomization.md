@@ -487,6 +487,11 @@ Subtle volumetric scattering can add atmosphere to tunnels and abandoned buildin
 
 #### Example presets
 
+
+<img width="1600" height="1408" alt="image" src="https://github.com/user-attachments/assets/b7df96c6-d2d8-4e3c-b9ab-2064fcd0248b" />
+
+
+
 | Setting | Soviet Relic | Veteran Stalker | Military Searchlight | Underground Explorer |
 |---|---:|---:|---:|---:|
 | Intensity | 30 | 40 | 65 | 30 |
