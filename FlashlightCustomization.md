@@ -5,10 +5,10 @@ Customize your head-mounted flashlight in S.T.A.L.K.E.R. 2: Heart of Chornobyl, 
 ## Getting started
 
 1. Close the game and open Wish Granter's Mod Organizer 2 (MO2) instance.
-2. Locate **FinFNS - S2AE - Achievements Enabler - Windows Defender False Positive** (the name may vary by release).
+2. Locate the **S2AE - Achievements Enabler** mod that is enabled in your Profile (the name may vary).
 3. Right-click the mod and select **Open in Explorer**.
 4. Navigate to `Root/Stalker2/Binaries/Win64/S2AE.cfg`.
-5. Back up the configuration file, then open it in a text editor.
+5. Back up the configuration file somewhere safe just in case you want to restore your default, then open it in a text editor.
 6. Locate the `# Flashlight` section and set `customizeFlashlight=true`.
 7. Edit the existing settings or replace the corresponding lines with a preset below. Do not duplicate keys or replace unrelated configuration sections.
 8. Save the file and launch through MO2. If using manual Root Builder deployment, Clear and Build as appropriate before launching.
@@ -234,4 +234,3 @@ Test in a dark interior, an outdoor nighttime location and a foggy environment. 
 
 - [Unreal Engine — Spot Lights](https://dev.epicgames.com/documentation/en-us/unreal-engine/spot-lights-in-unreal-engine)
 - [Unreal Engine — Volumetric Fog](https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine)
-- [Wish Granter on GitHub](https://github.com/Fluffernuttersandwich/WishGranter)
