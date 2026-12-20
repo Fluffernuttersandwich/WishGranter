@@ -750,7 +750,6 @@ You do not need to delete your personal mod just to switch back to a maintained 
 
 ## Further reading
 
-- [Wish Granter — GitHub repository](https://github.com/Fluffernuttersandwich/WishGranter)
 - [Wabbajack — Updating a modlist and preserving custom mods](https://www.wabbajack.org/discord_bot_tags/tags/permanent/general/update_modlist.html)
 - [Unreal Engine — Spot Lights](https://dev.epicgames.com/documentation/en-us/unreal-engine/spot-lights-in-unreal-engine)
 - [Unreal Engine — Volumetric Fog](https://dev.epicgames.com/documentation/en-us/unreal-engine/volumetric-fog-in-unreal-engine)
