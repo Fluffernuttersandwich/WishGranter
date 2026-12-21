@@ -52,6 +52,9 @@ After Launching it, should be looking somewhat like this:
 
 ## Step 2 — Configure Jackify
 
+<img width="1986" height="1750" alt="image" src="https://github.com/user-attachments/assets/cc9b3899-6629-4376-9830-27874fcb0454" />
+
+
 1. Obtain the current `WishGranter.wabbajack` file using the distribution information in the [main installation guide](InstallationGuide.md). The guide itself is not the mod list archive.
 2. Open Jackify and select **Install a Modlist**.
 3. Select the downloaded `.wabbajack` file.
