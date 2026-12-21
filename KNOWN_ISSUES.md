@@ -86,7 +86,7 @@ There might be others...
 
 ## 5. Grass texture bug, grass not loading correctly
 
-We're not sure exactly what cause this, but this workaround should work for you.
+We're not sure exactly what causes this for some users, but this workaround should work for you.
 
 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/515bccce-266b-4a8a-93b4-ca78aa7cb5ea" />
