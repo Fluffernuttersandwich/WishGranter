@@ -3,6 +3,25 @@
 <img width="2560" height="1440" alt="WG1" src="https://github.com/user-attachments/assets/d4dd400a-b2fe-40c3-b8e0-35a7825d2af0" />
 
 
+## 📺 Video Installation Guide
+
+For a step-by-step walkthrough of the installation process,
+watch the official Wish Granter Installation Guide below.
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=vNED12PKQwc">
+    <img src="https://img.youtube.com/vi/vNED12PKQwc/maxresdefault.jpg"
+         alt="Wish Granter Installation Guide"
+         width="800">
+  </a>
+</p>
+
+<p align="center">
+  <b><a href="https://www.youtube.com/watch?v=vNED12PKQwc">
+    ▶ Watch the Installation Guide on YouTube
+  </a></b>
+</p>
+
 ## Useful Links for WISH GRANTER:
 
 - [**Installation Guide**](https://github.com/Fluffernuttersandwich/WishGranter/blob/main/InstallationGuide.md)
