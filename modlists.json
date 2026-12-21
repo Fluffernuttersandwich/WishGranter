@@ -1,8 +1,8 @@
 [
   {
     "title": "Wish Granter",
-    "description": "A modular Wabbajack mod list for S.T.A.L.K.E.R. 2: Heart of Chornobyl. It offers multiple Profiles including CLIKRAD's Roadside Cinema, Fin's Wish, Borscht, and the Cinematic & Immersive Zone.",
-    "author": "FinFNS & CLIKRAD",
+    "description": "A modular Wabbajack mod list for S.T.A.L.K.E.R. 2: Heart of Chornobyl. It offers multiple Profiles including CLIKRAD\u0027s Roadside Cinema, Fin\u0027s Wish, Borscht, and the Cinematic \u0026 Immersive Zone.",
+    "author": "FinFNS \u0026 CLIKRAD",
     "maintainers": [
       "github/Fluffernuttersandwich"
     ],
@@ -19,7 +19,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Fluffernuttersandwich/WishGranter/main/assets/WG1.png",
       "readme": "https://github.com/Fluffernuttersandwich/WishGranter/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/Borscht.wabbajack_a712e318-2a7b-48ec-89b6-405231dfc9e3",
+      "download": "https://authored-files.wabbajack.org/WishGranter.wabbajack_6d927cb9-369c-42c5-adaa-a2e942f6cef5",
       "machineURL": "WishGranter",
       "discordURL": "https://discord.gg/ThxBBCzMNG",
       "websiteURL": "https://github.com/Fluffernuttersandwich/WishGranter",
@@ -31,17 +31,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "YFQsRQWLHuU=",
-      "Size": 102433263,
-      "NumberOfArchives": 266,
-      "SizeOfArchives": 17388857168,
-      "NumberOfInstalledFiles": 6360,
-      "SizeOfInstalledFiles": 20429517776,
-      "TotalSize": 37818374944
+      "Hash": "J4e+634qdAs=",
+      "Size": 15650673,
+      "NumberOfArchives": 368,
+      "SizeOfArchives": 24748051190,
+      "NumberOfInstalledFiles": 8340,
+      "SizeOfInstalledFiles": 29171735528,
+      "TotalSize": 53919786718
     },
-    "version": "2.1.0.5",
+    "version": "2.1.1.6",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-11-30T01:00:04.5400897Z",
+    "dateUpdated": "2026-12-21T14:18:08.8487827Z",
     "repositoryName": ""
   }
 ]
