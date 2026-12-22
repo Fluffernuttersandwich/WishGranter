@@ -86,15 +86,27 @@ There might be others...
 
 ## 5. Grass texture bug, grass not loading correctly
 
-We're not sure exactly what causes this for some users, but this workaround should work for you.
-
-
+### Issue 
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/515bccce-266b-4a8a-93b4-ca78aa7cb5ea" />
 
+We're not sure exactly what causes this for some users, but this workaround should work for you.
+
+### Workaround
 
 If using some Flora mods, like Autumn by PanKotan, try changing the in-game Graphics > Materials > to Epic. 
 
 That should fix it. If not, disable the Flora mod(s) you are using in MO2.
+
+------------------------------------------------------------------------
+
+## 6. Items in Trader Inventory screen are not fitting in grids correctly
+
+### Issue
+<img width="787" height="671" alt="image" src="https://github.com/user-attachments/assets/869e7bc2-c2ca-48c5-8761-6b5b05fd5a90" />
+
+### Workaround
+
+Press B key in-game to open the MCM, and change Inventory Dense Grid settings from 10 (default) to 8.
 
 ---
 
