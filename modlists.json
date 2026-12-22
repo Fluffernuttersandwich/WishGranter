@@ -19,7 +19,7 @@
     "links": {
       "image": "https://raw.githubusercontent.com/Fluffernuttersandwich/WishGranter/main/assets/WG1.png",
       "readme": "https://github.com/Fluffernuttersandwich/WishGranter/blob/main/README.md",
-      "download": "https://authored-files.wabbajack.org/WishGranter.wabbajack_5890190d-e527-420a-8055-90352fc5afa4",
+      "download": "https://authored-files.wabbajack.org/WishGranter.wabbajack_a8eecc09-bb8c-4ac7-bd09-3455ab0e2ae7",
       "machineURL": "WishGranter",
       "discordURL": "https://discord.gg/ThxBBCzMNG",
       "websiteURL": "https://github.com/Fluffernuttersandwich/WishGranter",
@@ -31,17 +31,17 @@
       }
     },
     "download_metadata": {
-      "Hash": "HFOO8SaL/6U=",
-      "Size": 15648127,
-      "NumberOfArchives": 368,
-      "SizeOfArchives": 24748051190,
-      "NumberOfInstalledFiles": 8340,
-      "SizeOfInstalledFiles": 29171735082,
-      "TotalSize": 53919786272
+      "Hash": "r4ilcuKooW8=",
+      "Size": 15641204,
+      "NumberOfArchives": 366,
+      "SizeOfArchives": 24747335815,
+      "NumberOfInstalledFiles": 8303,
+      "SizeOfInstalledFiles": 29174067162,
+      "TotalSize": 53921402977
     },
-    "version": "2.1.5.7",
+    "version": "2.1.5.8",
     "dateCreated": "1970-01-01T00:00:00Z",
-    "dateUpdated": "2026-12-21T15:48:23.4541082Z",
+    "dateUpdated": "2026-12-22T16:09:13.8467591Z",
     "repositoryName": ""
   }
 ]
