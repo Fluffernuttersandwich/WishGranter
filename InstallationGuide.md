@@ -369,6 +369,12 @@ Your Wabbajack folder, WG installation folder, and vanilla S.T.A.L.K.E.R. 2 inst
 4.  Click into WishGranter, then hit the Download and Install WishGranter button.
 5.  Select and/or create the Installation folder for WishGranter.
 
+
+<img width="1804" height="1374" alt="image" src="https://github.com/user-attachments/assets/d9e2bcca-5e1c-4c6d-ad08-c948aa7dfff6" />
+
+<img width="2796" height="1306" alt="image" src="https://github.com/user-attachments/assets/d970c4a3-5c8d-4e49-87da-3743af0ce448" />
+
+
 Choose the folder you created in Step 7, like the Examples below:
 
 ``` text
@@ -378,6 +384,9 @@ D:\Wabbajack_ModLists\WishGranter
 or
 E:\WishGranter
 ```
+
+<img width="3424" height="1758" alt="image" src="https://github.com/user-attachments/assets/6e26099c-44a6-49ef-acea-302675cca356" />
+
 
 Wabbajack will automatically populate a **Download Location** for the original mod
 archives.
