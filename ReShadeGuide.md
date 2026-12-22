@@ -9,7 +9,8 @@ ReShade allows you to customize the appearance of S.T.A.L.K.E.R. 2 using visual 
 - Enable any ReShade preset mods you want to use. You can enable multiple presets and switch between them in-game.
 - Launch S.T.A.L.K.E.R. 2 through MO2 and load into the game world.
 
-<!-- Insert screenshot of enabled ReShade mods in MO2 here. -->
+<img width="3116" height="734" alt="image" src="https://github.com/user-attachments/assets/5b1236b6-109d-4e95-8dbc-67733877c6d8" />
+
 
 ## 2. Open ReShade
 
@@ -17,7 +18,8 @@ Press the **Home** key on your keyboard to open the ReShade overlay.
 
 If a first-time tutorial appears, complete or skip it.
 
-<!-- Insert screenshot of the ReShade overlay here. -->
+<img width="1352" height="726" alt="image" src="https://github.com/user-attachments/assets/2a378e0e-aaf2-463e-9d66-3b3f4da2a397" />
+
 
 ## 3. Locate Your Presets
 
@@ -25,7 +27,7 @@ If a first-time tutorial appears, complete or skip it.
 - In the file browser that opens, select the **ReShadePresets** folder.
 - This folder contains the presets provided by the enabled Wish Granter preset mods.
 
-<!-- Insert screenshot of the ReShadePresets folder here. -->
+<img width="1356" height="650" alt="image" src="https://github.com/user-attachments/assets/8555801a-6d14-4f00-b51b-df542fe70105" />
 
 ## 4. Select a Preset
 
@@ -33,7 +35,9 @@ If a first-time tutorial appears, complete or skip it.
 - Allow ReShade a moment to load and compile its effects.
 - Press **Home** again to close the overlay and return to the game.
 
-<!-- Insert screenshot of preset selection here. -->
+
+<img width="1348" height="482" alt="image" src="https://github.com/user-attachments/assets/06fb562b-97a9-4151-b7c7-3c779203601b" />
+
 
 Once you have selected a preset, you can use the left and right arrows beside the preset selector to cycle through available presets in the same folder.
 
