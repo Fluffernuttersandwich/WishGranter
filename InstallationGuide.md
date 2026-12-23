@@ -468,6 +468,8 @@ Confirm:
 
 # ✅ Installation Complete
 
+## Super important and easily missed step: Once all the downloads have completed in the Wabbajack application, hit the _Install_ button!
+
 When Wabbajack reports that installation completed successfully, close
 Wabbajack.
 
