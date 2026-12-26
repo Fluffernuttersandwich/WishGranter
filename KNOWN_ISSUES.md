@@ -110,5 +110,56 @@ Press B key in-game to open the MCM, and change Inventory Dense Grid settings fr
 
 ---
 
+## 7. Frozen Black Screen When Launching STALKER 2
+
+If STALKER 2 launches but remains stuck on a black screen before reaching the main menu, the issue may be related to a corrupted DirectX or NVIDIA shader cache. This can affect both modded and vanilla installations of the game, and verifying game files through Steam does not necessarily resolve it.
+
+### Solution — Clear Shader Caches
+
+1. Completely close STALKER 2, Mod Organizer 2 (MO2), and Steam.
+2. Open the Windows Start Menu.
+3. Type **PowerShell** into the search bar.
+4. Right-click **Windows PowerShell** and select **Run as administrator**.
+5. If Windows asks for permission, select **Yes**.
+6. Copy the entire PowerShell script below.
+7. Paste it into the PowerShell window using **Ctrl + V**, then press **Enter**.
+
+```powershell
+$Caches = @(
+    "$env:LOCALAPPDATA\D3DSCache",
+    "$env:LOCALAPPDATA\NVIDIA\DXCache",
+    "$env:LOCALAPPDATA\NVIDIA\GLCache",
+    "$env:LOCALAPPDATA\NVIDIA\PerDriverVersion\DXCache",
+    "$env:USERPROFILE\AppData\LocalLow\NVIDIA\PerDriverVersion\DXCache",
+    "$env:PROGRAMDATA\NVIDIA Corporation\NV_Cache"
+)
+
+foreach ($Cache in $Caches) {
+    if (Test-Path -LiteralPath $Cache) {
+        Write-Host "Clearing: $Cache" -ForegroundColor Cyan
+
+        Get-ChildItem -LiteralPath $Cache -Force |
+            Remove-Item -Recurse -Force -ErrorAction SilentlyContinue
+    }
+}
+
+Write-Host "`nShader cache cleanup complete." -ForegroundColor Green
+```
+
+8. Wait for the script to finish, then close PowerShell.
+9. Restart your PC.
+10. Open Steam and MO2, then launch Wish Granter as you normally would.
+
+Some cache files may be locked by Windows or NVIDIA and cannot be removed. This is normal. The script does not delete your saved games, mods, or game settings.
+
+> [!IMPORTANT]
+> **Your next launch will take considerably longer than usual.** STALKER 2 will need to rebuild its shader cache and process shader compilation. Depending on your hardware, this may take several minutes or considerably longer. Be patient and do not prematurely close the game or terminate its process through Task Manager.
+
+Once shader compilation is complete, subsequent launches should return to normal.
+
+If the frozen black screen persists, attempt to launch vanilla STALKER 2 directly through Steam after clearing Root Builder. If vanilla is also affected, the issue may be unrelated to Wish Granter and require further troubleshooting of your graphics drivers, game configuration, or system memory.
+
+---
+
 *This document will be updated as additional WG issues and
 workarounds are identified.*
