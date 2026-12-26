@@ -178,7 +178,7 @@ For this process, we recommend using **NVCleanstall** by TechPowerUp. This free 
 1. Completely close STALKER 2, MO2, Steam, and any other running games.
 2. Download and launch **NVCleanstall** from the link above.
 3. Select **Manually select a driver version**.
-4. Locate and select **617.42 Game Ready WHQL**, ensuring it is compatible with your GPU and operating system.
+4. Locate and select **617.42 (Desktop) Game Ready WHQL**, ensuring it is compatible with your GPU and operating system.
 5. Click **Next**.
 6. On the component selection screen, select **Recommended**. You may also retain additional components you regularly use, such as NVIDIA HD Audio or the NVIDIA App.
 7. Click **Next** and allow NVCleanstall to download and prepare the driver.
