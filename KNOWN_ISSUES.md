@@ -159,6 +159,47 @@ Once shader compilation is complete, subsequent launches should return to normal
 
 If the frozen black screen persists, attempt to launch vanilla STALKER 2 directly through Steam after clearing Root Builder. If vanilla is also affected, the issue may be unrelated to Wish Granter and require further troubleshooting of your graphics drivers, game configuration, or system memory.
 
+### Alternative Solution — NVIDIA Graphics Driver Rollback
+
+If clearing your shader caches does not resolve the frozen black screen, NVIDIA GPU users may want to try rolling back to an earlier graphics driver. Newer graphics drivers can occasionally introduce stability, shader compilation, or DirectX 12 compatibility issues.
+
+**Recommended NVIDIA Game Ready Driver: 617.42 WHQL**
+
+For this process, we recommend using **NVCleanstall** by TechPowerUp. This free utility allows you to select a specific NVIDIA driver version and perform a clean installation without unnecessary software components.
+
+#### Useful Links
+
+- [Download NVCleanstall — TechPowerUp](https://www.techpowerup.com/download/techpowerup-nvcleanstall/)
+- [NVIDIA Official Driver Search](https://www.nvidia.com/Download/Find.aspx)
+- [NVIDIA Graphics Driver Archive — TechPowerUp](https://www.techpowerup.com/download/nvidia-geforce-graphics-drivers/)
+
+#### Installing NVIDIA Driver 617.42 Using NVCleanstall
+
+1. Completely close STALKER 2, MO2, Steam, and any other running games.
+2. Download and launch **NVCleanstall** from the link above.
+3. Select **Manually select a driver version**.
+4. Locate and select **617.42 Game Ready WHQL**, ensuring it is compatible with your GPU and operating system.
+5. Click **Next**.
+6. On the component selection screen, select **Recommended**. You may also retain additional components you regularly use, such as NVIDIA HD Audio or the NVIDIA App.
+7. Click **Next** and allow NVCleanstall to download and prepare the driver.
+8. On the installation tweaks screen, enable **Perform a Clean Installation**. Leave the other advanced tweaks at their default settings.
+9. Click **Next**, then **Install**, and follow the NVIDIA installation prompts.
+10. Restart your PC once installation is complete.
+11. Perform the shader cache cleanup described in the previous section.
+12. Launch Wish Granter normally through MO2.
+
+If driver 617.42 is not available in the NVCleanstall dropdown menu, download the compatible driver package from NVIDIA's official website or the TechPowerUp driver archive. Then select **Use driver files on disk** within NVCleanstall and browse to the downloaded installer.
+
+> [!NOTE]
+> Your monitors may briefly flicker or go black during driver installation. This is normal. A clean installation may also reset your NVIDIA Control Panel settings, including custom G-SYNC, frame rate, and power management settings.
+
+> [!IMPORTANT]
+> Your first launch of STALKER 2 following a driver change and shader cache cleanup may take considerably longer than usual. Allow the game sufficient time to rebuild its shaders before assuming it has frozen.
+
+This is an optional troubleshooting recommendation, not a requirement for Wish Granter. If your current graphics driver is working correctly, there is no need to roll it back. Older drivers may also lack newer security fixes, game optimizations, and hardware support.
+
+**AMD and Intel GPU users should skip this section.**
+
 ---
 
 *This document will be updated as additional WG issues and
