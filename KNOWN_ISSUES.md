@@ -202,5 +202,19 @@ This is an optional troubleshooting recommendation, not a requirement for Wish G
 
 ---
 
+## 8. MO2 fails to launch the game?
+
+Sometimes the Mod List download and installation process doesn't complete, or users forget to hit the install button at the end of the process. 
+
+Close MO2, open Wabbajack, download and Install WishGranter again over your current installation folders. 
+
+If Wabbajack says the download has completed, look around and hit the installation button. 
+
+After it has completed both the download and installation process, close Wabbajack, open MO2, and Run the game. 
+
+You _should be_ good to go. 
+
+---
+
 *This document will be updated as additional WG issues and
 workarounds are identified.*
