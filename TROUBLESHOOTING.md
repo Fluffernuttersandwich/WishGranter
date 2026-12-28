@@ -58,7 +58,94 @@ You trigger Rule 11—and are on your own for troubleshooting—if you do any of
 
 ------------------------------------------------------------------------
 
-## 📜 Finding Your STALKER 2 Logs
+## 📜 Where to Find Logs for Troubleshooting Assistance
+
+When requesting troubleshooting assistance for **Wish Granter**, providing the appropriate logs can significantly reduce the time it takes to identify and resolve your issue.
+
+Please reproduce the issue before collecting your logs so that they contain relevant information from your most recent game session.
+
+### 1. STALKER 2 Game Logs
+
+Press `Win + R`, paste the following path, and press Enter:
+
+```text
+%LOCALAPPDATA%\Stalker2\Saved\Logs
+```
+
+Provide the most recent `Stalker2.log` or timestamped game log associated with your issue.
+
+### 2. STALKER 2 Crash Reports
+
+If your game crashes, press `Win + R`, paste the following path, and press Enter:
+
+```text
+%LOCALAPPDATA%\Stalker2\Saved\Crashes
+```
+
+Locate the most recent crash folder, compress the entire folder into a ZIP archive, and provide it when requesting assistance.
+
+**Important:** The `CrashReportClient.ini` file alone is not a crash report. We need the entire crash folder, particularly the `CrashContext.runtime-xml` and any associated `.dmp` files.
+
+You may see files such as:
+
+``` text
+CrashContext.runtime-xml
+CrashReportClient.ini
+Stalker2.log
+UE*.dmp
+```
+
+### 3. UE4SS Logs
+
+Open your Wish Granter installation folder and navigate to:
+
+```text
+mods\Borscht UE4SS Implementation\Root\Stalker2\Binaries\Win64\ue4ss\
+```
+
+Provide the `UE4SS.log` file.
+
+Alternatively, you can access this location through Mod Organizer 2 (MO2):
+
+1. Locate **Borscht UE4SS Implementation** in MO2's left pane.
+2. Right-click the mod and select **Open in Explorer**.
+3. Navigate to `Root\Stalker2\Binaries\Win64\ue4ss\`.
+4. Locate and upload `UE4SS.log`.
+
+### 4. Mod Organizer 2 Logs
+
+If you are experiencing issues launching the game, deploying mods, or using MO2 itself, navigate to the `logs` folder within your Wish Granter installation directory.
+
+Provide the following files, if available:
+
+- `mo_interface.log`
+- The most recent `usvfs` log.
+
+These are particularly useful when the game fails to launch entirely or MO2 immediately unlocks after clicking **Run**.
+
+### 5. Additional Information
+
+When requesting troubleshooting assistance, please include:
+
+- Your current Wish Granter revision.
+- Which Wish Granter profile you are using.
+- Your CPU, GPU, and amount of RAM.
+- A description of the issue and when it occurs.
+- Whether the issue is consistently reproducible.
+- Whether vanilla STALKER 2 launches successfully.
+- Whether you have added, removed, disabled, or modified any mods (Rule 11).
+- Whether you have switched profiles during your playthrough.
+- Any troubleshooting steps you have already attempted.
+
+### Important Reminders
+
+- Always provide the actual log files rather than screenshots of their contents.
+- Verify that the timestamps of your logs correspond to the session in which the issue occurred.
+- If multiple files are requested, consider compressing them into a single ZIP archive.
+- If you are experiencing save-loading crashes, preserve both working and non-working saves.
+- Avoid reinstalling the mod list, deleting saves, or making significant changes to your installation before receiving troubleshooting assistance.
+
+Providing complete and accurate information helps the support team identify the underlying issue and get you back into the Zone as quickly as possible.
 
 STALKER 2 stores its logs under your Windows user profile.
 
@@ -86,34 +173,6 @@ If you are requesting support for a problem that did **not** crash the
 game, please provide the most recent `Stalker2.log`.
 
 ------------------------------------------------------------------------
-
-## 💥 Finding Crash Reports
-
-If STALKER 2 crashes, additional diagnostic information is normally
-created here.
-
-Press **Win + R**, paste:
-
-``` text
-%LOCALAPPDATA%\Stalker2\Saved\Crashes
-```
-
-and press **Enter**.
-
-The full path normally looks like:
-
-``` text
-C:\Users\Username\AppData\Local\Stalker2\Saved\Crashes
-```
-
-You may see files such as:
-
-``` text
-CrashContext.runtime-xml
-CrashReportClient.ini
-Stalker2.log
-UE*.dmp
-```
 
 ### 📦 If the Game Crashed
 
