@@ -2,7 +2,7 @@
 
 This guide covers keyboard and mouse controls for **Wish Granter**, including the original game controls, additional mod hotkeys, and our recommended classic-style quick-use setup.
 
-Applies to Fin's Wish, Borscht, Clikrad's Roadside Cinema, and the Cinematic & Immersive Zone. Not every mod is enabled in every profile. Your selected FOMOD options, HUD, and personal settings may also change which shortcuts are available.
+Applies to Fin's Wish, Borscht, Clikrad's Roadside Cinema, and the Cinematic & Immersive Zone. Not every mod is enabled in every profile. Your selected FOMOD options, ReShade/OptiScaler presets, HUD, and personal settings may also change which shortcuts are available.
 
 > [!IMPORTANT]
 > **" ` " is the developer console key.** The previous F4 assignment has been changed to make room for four dedicated quick-access item keys. We recommend using **Tappable Quick Slots** with F1–F4. This is a recommended layout, not an automatic change to your personal controls.
